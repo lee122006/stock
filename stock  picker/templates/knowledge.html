@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block head %}
+  {% if is_index %}
+    <title>Knowledge Center | Learn Stock Valuation & Ratios | StockScore</title>
+    <meta name="description" content="Master stock research with our beginner-friendly guides. Learn what PE ratio, ROCE, ROE, and Debt to Equity mean in everyday language.">
+    <link rel="canonical" href="http://127.0.0.1:3000/knowledge">
+  {% else %}
+    <title>{{ article.title }} | Stock Valuation Guides | StockScore</title>
+    <meta name="description" content="{{ article.summary }}">
+    <link rel="canonical" href="http://127.0.0.1:3000/knowledge/{{ article.slug }}">
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+<div class="stock-view" style="display: block; padding-bottom: 60px;">
+
+  <!-- Breadcrumbs -->
+  <div style="font-size: 13.5px; color: var(--text-tertiary); margin-bottom: 20px; display: flex; gap: 8px;">
+    <a href="/" style="color: var(--text-secondary);">Home</a>
+    <span>/</span>
+    {% if is_index %}
+      <span style="font-weight: 600; color: var(--text-primary);">Knowledge Center</span>
+    {% else %}
+      <a href="/knowledge" style="color: var(--text-secondary);">Knowledge Center</a>
+      <span>/</span>
+      <span style="font-weight: 600; color: var(--text-primary);">{{ article.title }}</span>
+    {% endif %}
+  </div>
+
+  {% if is_index %}
+    <!-- Index View -->
+    <div class="stock-header" style="flex-direction: column; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 32px; margin-bottom: 32px;">
+      <h1 class="stock-name" style="font-size: 32px;">Knowledge Center</h1>
+      <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; max-width: 780px;">
+        Invest with confidence by mastering the basics. We explain complex financial metrics in plain, simple English with no confusing wall-street jargon. Click on any topic below to learn more and see practical stock examples.
+      </p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px;">
+      {% for art in articles %}
+        <div class="procon-card" style="padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <h3 style="font-size: 18px; font-weight: 700; color: var(--text-primary); margin-bottom: 8px;">{{ art.title }}</h3>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0;">{{ art.summary }}</p>
+          </div>
+          <a href="/knowledge/{{ art.slug }}" style="color: var(--accent-primary); font-weight: 600; font-size: 13.5px;">Read Guide →</a>
+        </div>
+      {% endfor %}
+    </div>
+
+  {% else %}
+    <!-- Individual Article View -->
+    <div class="stock-grid-2col" style="grid-template-columns: 1.3fr 0.7fr;">
+      
+      <!-- Article Body -->
+      <div class="about-card" style="padding: 32px; border-radius: 20px;">
+        <h1 style="font-family: var(--font-display); font-size: 28px; font-weight: 800; color: var(--text-primary); margin-bottom: 12px; line-height: 1.2;">
+          {{ article.title }}
+        </h1>
+        <div style="font-size: 12px; color: var(--text-tertiary); margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
+          Published by StockScore Editorial • Reading time: 4 mins
+        </div>
+        
+        <div class="article-markdown-body" style="font-size: 15px; color: var(--text-secondary); line-height: 1.7; display: flex; flex-direction: column; gap: 16px;">
+          {{ article.html_content | safe }}
+        </div>
+      </div>
+
+      <!-- Side panel: Related stocks and other articles -->
+      <div style="display: flex; flex-direction: column; gap: 24px;">
+        <!-- Example Stocks linked to this ratio -->
+        <div class="procon-card" style="padding: 24px; border-top: 3px solid var(--accent-primary);">
+          <h3 style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-secondary); margin-bottom: 16px; font-weight: 700;">
+            Stocks with {{ article.short_name }} In Focus
+          </h3>
+          <p style="font-size: 12px; color: var(--text-tertiary); margin-bottom: 12px;">{{ article.examples_summary }}</p>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            {% for stock in related_stocks %}
+              <a href="/stocks/{{ stock.symbol }}" style="display: flex; align-items: center; justify-content: space-between; padding: 10px; border-radius: 8px; border: 1px solid var(--border); text-decoration: none;" class="similar-item-link">
+                <div style="display: flex; flex-direction: column;">
+                  <span style="font-weight: 600; font-size: 13px; color: var(--text-primary);">{{ stock.symbol }}</span>
+                  <span style="font-size: 10px; color: var(--text-tertiary);">{{ stock.name }}</span>
+                </div>
+                <div style="text-align: right;">
+                  <span style="font-size: 12px; font-weight: 600; color: var(--text-primary);">{{ stock.value }}</span>
+                </div>
+              </a>
+            {% endfor %}
+          </div>
+        </div>
+
+        <!-- Other guides -->
+        <div class="procon-card" style="padding: 24px;">
+          <h3 style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-secondary); margin-bottom: 16px; font-weight: 700;">
+            Other Educational Guides
+          </h3>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
+            {% for art in other_articles %}
+              <li>
+                <a href="/knowledge/{{ art.slug }}" style="font-size: 13.5px; font-weight: 600; color: var(--accent-primary); text-decoration: none;">
+                  {{ art.title }}
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  {% endif %}
+
+</div>
+{% endblock %}

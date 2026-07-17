@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block head %}
+<title>Top {{ sector_name }} Stocks in India | Sector Analysis | StockScore</title>
+<meta name="description" content="Explore the best performing stocks in the {{ sector_name }} sector. View descriptions and research scores of all constituents in the Nifty 500.">
+<link rel="canonical" href="http://127.0.0.1:3000/sector/{{ sector_slug }}">
+{% endblock %}
+
+{% block content %}
+<div class="stock-view" style="display: block; padding-bottom: 60px;">
+  
+  <!-- Breadcrumbs -->
+  <div style="font-size: 13.5px; color: var(--text-tertiary); margin-bottom: 20px; display: flex; gap: 8px;">
+    <a href="/" style="color: var(--text-secondary);">Home</a>
+    <span>/</span>
+    <span style="font-weight: 600; color: var(--text-primary);">Sectors</span>
+    <span>/</span>
+    <span>{{ sector_name }}</span>
+  </div>
+
+  <div class="stock-header" style="flex-direction: column; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 32px; margin-bottom: 32px;">
+    <h1 class="stock-name" style="font-size: 32px;">{{ sector_name }} Sector Analysis</h1>
+    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; max-width: 780px;">
+      {{ sector_desc }} Explore the list of Nifty 500 constituents in this sector below, sorted by their calculated StockScore. Click on any stock to view detailed financials, strengths, and weaknesses.
+    </p>
+  </div>
+
+  <div class="metrics-section">
+    <h3 class="section-title-simple" style="margin-bottom: 20px;">{{ constituents | length }} Stocks in {{ sector_name }}</h3>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;">
+      {% for stock in constituents %}
+        <a href="/stocks/{{ stock.symbol }}" class="similar-item" style="display: flex; align-items: center; justify-content: space-between; text-decoration: none; padding: 16px; border-radius: 12px; transition: all var(--transition-fast);">
+          <div class="similar-name-symbol">
+            <span class="similar-symbol" style="font-size: 15px; font-weight: 700; color: var(--text-primary);">{{ stock.symbol }}</span>
+            <span class="similar-name" style="font-size: 12px; color: var(--text-secondary); max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">{{ stock.name }}</span>
+          </div>
+          <div class="similar-price-group">
+            <span class="rating-badge {% if stock.is_live %}{% if stock.score >= 80 %}strong{% elif stock.score >= 65 %}good{% else %}average{% endif %}{% endif %}" style="font-size: 12px; padding: 3px 10px;">{{ stock.score if stock.is_live else '--' }}</span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("stockscore-theme") || "light";
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css">
+  {% block head %}{% endblock %}
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header>
+      <a href="/" class="logo-container" id="logo-home-trigger">
+        <div class="logo-icon">S</div>
+        <span class="brand-name">StockScore</span>
+      </a>
+      
+      <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light mode">
+        <!-- Moon Icon -->
+        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+        </svg>
+        <!-- Sun Icon -->
+        <svg id="theme-icon-sun" style="display: none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M4.929 4.929l1.591 1.591m10.962 10.962l1.591 1.591M3.75 12h2.25m13.5 0h2.25M4.929 19.071l1.591-1.591m10.962-10.962l1.591-1.591M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div style="text-align: center; margin-bottom: 24px; font-size: 14px; display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
+        <a href="/" style="font-weight: 500; color: var(--text-secondary);">Home</a>
+        <a href="/category/highest-rated" style="font-weight: 500; color: var(--text-secondary);">Highest Rated</a>
+        <a href="/knowledge" style="font-weight: 500; color: var(--text-secondary);">Knowledge Center</a>
+        <a href="/sitemap.xml" style="font-weight: 500; color: var(--text-secondary);">Sitemap</a>
+      </div>
+      <p class="disclaimer">
+        This website provides stock research and educational information only. It does not provide investment advice or recommendations. Data is sourced from public market providers and may be delayed.
+      </p>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

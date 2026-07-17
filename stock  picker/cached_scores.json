@@ -1,0 +1,2164 @@
+{
+  "360ONE": {
+    "data": {
+      "name": "360 One Wam Limited",
+      "symbol": "360ONE",
+      "yahooSymbol": "360ONE.NS",
+      "is_live": true,
+      "price": 1109.5,
+      "change": 39.5,
+      "dayChangePercent": 3.69,
+      "score": 22,
+      "rating": "High Risk",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "metrics": {
+        "Current Price": "\u20b91,109.50",
+        "Market Cap": "\u20b945,122 Cr",
+        "P/E Ratio": "38.02x",
+        "P/B Ratio": "4.57x",
+        "ROCE": "Not available",
+        "ROE": "14.39%",
+        "Debt to Equity": "1.62",
+        "EPS": "\u20b929.18",
+        "Dividend Yield": "162.00%",
+        "Profit Growth": "11.00%",
+        "Sales Growth": "26.90%",
+        "Operating Margin": "57.66%",
+        "Net Margin": "27.16%",
+        "Book Value": "\u20b9242.53",
+        "52 Week High": "\u20b91,273.80",
+        "52 Week Low": "\u20b9906.05",
+        "Distance from 52 Week High": "12.90%",
+        "Average Volume": "1,175,177",
+        "Sector": "Financial Services",
+        "Industry": "Asset Management",
+        "Promoter Holding": "16.94%",
+        "Institutional Holding": "67.57%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 22,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year."
+        ],
+        "strengths": [
+          "Steady profit growth"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)",
+          "High debt-to-equity ratio increases operational risk"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 61,
+        "Valuation": 43,
+        "Momentum": 87,
+        "Risk": 57
+      },
+      "strengths": [
+        "Steady profit growth"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)",
+        "High debt-to-equity ratio increases operational risk"
+      ]
+    },
+    "timestamp": 1783143965.5795782,
+    "is_live": true
+  },
+  "ABB": {
+    "data": {
+      "name": "ABB India Limited",
+      "symbol": "ABB",
+      "yahooSymbol": "ABB.NS",
+      "is_live": true,
+      "price": 6950.5,
+      "change": 89.5,
+      "dayChangePercent": 1.3,
+      "score": 29,
+      "rating": "High Risk",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "metrics": {
+        "Current Price": "\u20b96,950.50",
+        "Market Cap": "\u20b91.47 Lakh Cr",
+        "P/E Ratio": "94.33x",
+        "P/B Ratio": "18.80x",
+        "ROCE": "Not available",
+        "ROE": "Not available",
+        "Debt to Equity": "1.08",
+        "EPS": "\u20b973.68",
+        "Dividend Yield": "57.00%",
+        "Profit Growth": "276.00%",
+        "Sales Growth": "0.80%",
+        "Operating Margin": "11.50%",
+        "Net Margin": "22.26%",
+        "Book Value": "\u20b9369.78",
+        "52 Week High": "\u20b97,822.50",
+        "52 Week Low": "\u20b94,637.50",
+        "Distance from 52 Week High": "11.15%",
+        "Average Volume": "441,532",
+        "Sector": "Industrials",
+        "Industry": "Specialty Industrial Machinery",
+        "Promoter Holding": "75.31%",
+        "Institutional Holding": "13.40%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 29,
+        "rating": "High Risk",
+        "isPartial": true,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year."
+        ],
+        "strengths": [
+          "Steady profit growth"
+        ],
+        "weaknesses": [
+          "Expensive valuation multiples P/E > 45"
+        ]
+      },
+      "health": {
+        "Financial Health": 46,
+        "Growth": 100,
+        "Valuation": 10,
+        "Momentum": 89,
+        "Risk": 38
+      },
+      "strengths": [
+        "Steady profit growth"
+      ],
+      "weaknesses": [
+        "Expensive valuation multiples P/E > 45"
+      ]
+    },
+    "timestamp": 1783228283.8278658,
+    "is_live": true
+  },
+  "ACC": {
+    "data": {
+      "name": "ACC Limited",
+      "symbol": "ACC",
+      "yahooSymbol": "ACC.NS",
+      "is_live": true,
+      "price": 1393.8,
+      "change": 43.1,
+      "dayChangePercent": 3.19,
+      "score": 10,
+      "rating": "High Risk",
+      "sector": "Basic Materials",
+      "industry": "Building Materials",
+      "metrics": {
+        "Current Price": "\u20b91,393.80",
+        "Market Cap": "\u20b926,174 Cr",
+        "P/E Ratio": "12.28x",
+        "P/B Ratio": "1.27x",
+        "ROCE": "Not available",
+        "ROE": "10.93%",
+        "Debt to Equity": "2.08",
+        "EPS": "\u20b9113.46",
+        "Dividend Yield": "54.00%",
+        "Profit Growth": "-68.30%",
+        "Sales Growth": "32.30%",
+        "Operating Margin": "4.95%",
+        "Net Margin": "8.30%",
+        "Book Value": "\u20b91,094.35",
+        "52 Week High": "\u20b92,028.80",
+        "52 Week Low": "\u20b91,251.70",
+        "Distance from 52 Week High": "31.30%",
+        "Average Volume": "216,224",
+        "Sector": "Basic Materials",
+        "Industry": "Building Materials",
+        "Promoter Holding": "57.49%",
+        "Institutional Holding": "22.77%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 10,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Contracting quarterly profit margins",
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 10,
+        "Valuation": 82,
+        "Momentum": 69,
+        "Risk": 73
+      },
+      "strengths": [
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Contracting quarterly profit margins",
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1783228349.5770028,
+    "is_live": true
+  },
+  "ACMESOLAR": {
+    "data": {
+      "name": "ACME SOLAR HOLDINGS LTD",
+      "symbol": "ACMESOLAR",
+      "yahooSymbol": "ACMESOLAR.NS",
+      "is_live": true,
+      "price": 367.15,
+      "change": -16.55,
+      "dayChangePercent": -4.31,
+      "score": 22,
+      "rating": "High Risk",
+      "sector": "Utilities",
+      "industry": "Utilities - Renewable",
+      "metrics": {
+        "Current Price": "\u20b9367.15",
+        "Market Cap": "\u20b925,931 Cr",
+        "P/E Ratio": "44.94x",
+        "P/B Ratio": "4.39x",
+        "ROCE": "Not available",
+        "ROE": "10.41%",
+        "Debt to Equity": "3.93",
+        "EPS": "\u20b98.17",
+        "Dividend Yield": "5.00%",
+        "Profit Growth": "6.30%",
+        "Sales Growth": "12.50%",
+        "Operating Margin": "64.99%",
+        "Net Margin": "19.90%",
+        "Book Value": "\u20b983.56",
+        "52 Week High": "\u20b9398.15",
+        "52 Week Low": "\u20b9195.90",
+        "Distance from 52 Week High": "7.79%",
+        "Average Volume": "2,343,547",
+        "Sector": "Utilities",
+        "Industry": "Utilities - Renewable",
+        "Promoter Holding": "71.59%",
+        "Institutional Holding": "5.92%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 22,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Healthy price recovery, trading close to its 52-week high."
+        ],
+        "strengths": [
+          "Price near 52-week high"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)",
+          "High debt-to-equity ratio increases operational risk"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 56,
+        "Valuation": 33,
+        "Momentum": 92,
+        "Risk": 100
+      },
+      "strengths": [
+        "Price near 52-week high"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)",
+        "High debt-to-equity ratio increases operational risk"
+      ]
+    },
+    "timestamp": 1783445054.783848,
+    "is_live": true
+  },
+  "AUBANK": {
+    "data": {
+      "name": "AU Small Finance Bank Limited",
+      "symbol": "AUBANK",
+      "yahooSymbol": "AUBANK.NS",
+      "is_live": true,
+      "price": 1058.4,
+      "change": 1.4,
+      "dayChangePercent": 0.13,
+      "score": 99,
+      "rating": "Strong",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "metrics": {
+        "Current Price": "\u20b91,058.40",
+        "Market Cap": "\u20b979,206 Cr",
+        "P/E Ratio": "30.21x",
+        "P/B Ratio": "3.96x",
+        "ROCE": "Not available",
+        "ROE": "Not available",
+        "Debt to Equity": "Not available",
+        "EPS": "\u20b935.03",
+        "Dividend Yield": "9.00%",
+        "Profit Growth": "62.60%",
+        "Sales Growth": "37.10%",
+        "Operating Margin": "35.55%",
+        "Net Margin": "21.37%",
+        "Book Value": "\u20b9267.24",
+        "52 Week High": "\u20b91,079.55",
+        "52 Week Low": "\u20b9682.15",
+        "Distance from 52 Week High": "1.96%",
+        "Average Volume": "2,158,468",
+        "Sector": "Financial Services",
+        "Industry": "Banks - Regional",
+        "Promoter Holding": "31.31%",
+        "Institutional Holding": "49.80%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 99,
+        "rating": "Strong",
+        "isPartial": true,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Double-digit expansion with profit growth >30% and revenue growth >15%."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Healthy revenue growth",
+          "Strong profitability growth"
+        ],
+        "weaknesses": [
+          "Subject to general industry market conditions"
+        ]
+      },
+      "health": {
+        "Financial Health": 65,
+        "Growth": 100,
+        "Valuation": 55,
+        "Momentum": 98,
+        "Risk": 25
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Healthy revenue growth",
+        "Strong profitability growth"
+      ],
+      "weaknesses": [
+        "Subject to general industry market conditions"
+      ]
+    },
+    "timestamp": 1783168085.6595063,
+    "is_live": true
+  },
+  "ADANIENT": {
+    "data": {
+      "name": "Adani Enterprises Limited",
+      "symbol": "ADANIENT",
+      "yahooSymbol": "ADANIENT.NS",
+      "is_live": true,
+      "price": 3188.9,
+      "change": 11.4,
+      "dayChangePercent": 0.36,
+      "score": 62,
+      "rating": "Average",
+      "sector": "Energy",
+      "industry": "Thermal Coal",
+      "metrics": {
+        "CMP": "\u20b93,188.90",
+        "Market Cap": "\u20b94.54 Lakh Cr",
+        "52W High": "\u20b93,245.00",
+        "52W Low": "\u20b91,753.00",
+        "P/E": "43.07x",
+        "P/B": "5.09x",
+        "ROCE": "2.90%",
+        "ROE": "13.66%",
+        "D/E": "1.20",
+        "Profit Growth": "Not available",
+        "Sales Growth": "20.30%",
+        "Operating Margin": "5.53%",
+        "Dividend Yield": "4.00%",
+        "Promoter Holding": "74.33%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.75",
+        "P/E Ratio": "43.07x",
+        "Debt to Equity": "1.20",
+        "Distance from 52 Week High": "1.73%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 62,
+        "rating": "Average",
+        "isPartial": true,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Strong revenue expansion exceeding 15%."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Rising sales demand"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 40,
+        "Growth": 50,
+        "Valuation": 35,
+        "Momentum": 98,
+        "Risk": 42
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Rising sales demand"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1784044127.734299,
+    "is_live": true
+  },
+  "ADANIGREEN": {
+    "data": {
+      "name": "Adani Green Energy Limited",
+      "symbol": "ADANIGREEN",
+      "yahooSymbol": "ADANIGREEN.NS",
+      "is_live": true,
+      "price": 1604.5,
+      "change": 58.0,
+      "dayChangePercent": 3.75,
+      "score": 44,
+      "rating": "Weak",
+      "sector": "Utilities",
+      "industry": "Utilities - Renewable",
+      "metrics": {
+        "CMP": "\u20b91,604.50",
+        "Market Cap": "\u20b92.64 Lakh Cr",
+        "52W High": "\u20b91,631.50",
+        "52W Low": "\u20b9765.00",
+        "P/E": "164.73x",
+        "P/B": "13.70x",
+        "ROCE": "6.31%",
+        "ROE": "7.58%",
+        "D/E": "3.47",
+        "Profit Growth": "209.80%",
+        "Sales Growth": "14.30%",
+        "Operating Margin": "59.69%",
+        "Dividend Yield": "Not available",
+        "Promoter Holding": "82.27%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "1.22",
+        "P/E Ratio": "164.73x",
+        "Debt to Equity": "3.47",
+        "Distance from 52 Week High": "1.65%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 44,
+        "rating": "Weak",
+        "isPartial": false,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Steady profit growth"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)",
+          "High debt-to-equity ratio increases operational risk",
+          "Expensive valuation multiples P/E > 45"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 100,
+        "Valuation": 10,
+        "Momentum": 98,
+        "Risk": 100
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Steady profit growth"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)",
+        "High debt-to-equity ratio increases operational risk",
+        "Expensive valuation multiples P/E > 45"
+      ]
+    },
+    "timestamp": 1784044135.9481313,
+    "is_live": true
+  },
+  "ABREL": {
+    "data": {
+      "name": "Aditya Birla Real Estate Limited",
+      "symbol": "ABREL",
+      "yahooSymbol": "ABREL.NS",
+      "is_live": true,
+      "price": 1405.6,
+      "change": -18.5,
+      "dayChangePercent": -1.3,
+      "score": 10,
+      "rating": "High Risk",
+      "sector": "Real Estate",
+      "industry": "Real Estate Services",
+      "metrics": {
+        "Current Price": "\u20b91,405.60",
+        "Market Cap": "\u20b915,543 Cr",
+        "P/E Ratio": "Not available",
+        "P/B Ratio": "4.20x",
+        "ROCE": "Not available",
+        "ROE": "-8.91%",
+        "Debt to Equity": "1.52",
+        "EPS": "\u20b9-29.52",
+        "Dividend Yield": "18.00%",
+        "Profit Growth": "Not available",
+        "Sales Growth": "Not available",
+        "Operating Margin": "-216.21%",
+        "Net Margin": "-25.35%",
+        "Book Value": "\u20b9334.58",
+        "52 Week High": "\u20b92,369.40",
+        "52 Week Low": "\u20b91,080.10",
+        "Distance from 52 Week High": "40.68%",
+        "Average Volume": "308,988",
+        "Sector": "Real Estate",
+        "Industry": "Real Estate Services",
+        "Promoter Holding": "55.43%",
+        "Institutional Holding": "21.75%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 10,
+        "rating": "High Risk",
+        "isPartial": true,
+        "reasons": [
+          "Stable operational parameters matching peer directories."
+        ],
+        "strengths": [
+          "Established market presence in its specific sector"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Weak shareholder returns (ROE < 15%)",
+          "High debt-to-equity ratio increases operational risk"
+        ]
+      },
+      "health": {
+        "Financial Health": 24,
+        "Growth": 50,
+        "Valuation": 60,
+        "Momentum": 59,
+        "Risk": 53
+      },
+      "strengths": [
+        "Established market presence in its specific sector"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Weak shareholder returns (ROE < 15%)",
+        "High debt-to-equity ratio increases operational risk"
+      ]
+    },
+    "timestamp": 1783228294.9645278,
+    "is_live": true
+  },
+  "CENTRALBK": {
+    "data": {
+      "name": "Central Bank of India",
+      "symbol": "CENTRALBK",
+      "yahooSymbol": "CENTRALBK.NS",
+      "is_live": true,
+      "price": 32.8,
+      "change": 0.25,
+      "dayChangePercent": 0.77,
+      "score": 10,
+      "rating": "High Risk",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "metrics": {
+        "Current Price": "\u20b932.80",
+        "Market Cap": "\u20b929,689 Cr",
+        "P/E Ratio": "6.56x",
+        "P/B Ratio": "0.76x",
+        "ROCE": "Not available",
+        "ROE": "11.91%",
+        "Debt to Equity": "Not available",
+        "EPS": "\u20b95.00",
+        "Dividend Yield": "423.00%",
+        "Profit Growth": "-35.40%",
+        "Sales Growth": "44.80%",
+        "Operating Margin": "34.41%",
+        "Net Margin": "24.42%",
+        "Book Value": "\u20b942.89",
+        "52 Week High": "\u20b940.92",
+        "52 Week Low": "\u20b929.32",
+        "Distance from 52 Week High": "19.84%",
+        "Average Volume": "13,421,715",
+        "Sector": "Financial Services",
+        "Industry": "Banks - Regional",
+        "Promoter Holding": "81.19%",
+        "Institutional Holding": "9.30%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 10,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Contracting quarterly profit margins",
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 65,
+        "Growth": 15,
+        "Valuation": 90,
+        "Momentum": 80,
+        "Risk": 25
+      },
+      "strengths": [
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Contracting quarterly profit margins",
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1783142428.4725075,
+    "is_live": true
+  },
+  "COALINDIA": {
+    "data": {
+      "name": "Coal India Limited",
+      "symbol": "COALINDIA",
+      "yahooSymbol": "COALINDIA.NS",
+      "is_live": true,
+      "price": 430.6,
+      "change": 0.4,
+      "dayChangePercent": 0.09,
+      "score": 33,
+      "rating": "High Risk",
+      "sector": "Energy",
+      "industry": "Thermal Coal",
+      "metrics": {
+        "CMP": "\u20b9430.60",
+        "Market Cap": "\u20b92.65 Lakh Cr",
+        "52W High": "\u20b9491.25",
+        "52W Low": "\u20b9368.65",
+        "P/E": "8.53x",
+        "P/B": "2.23x",
+        "ROCE": "26.45%",
+        "ROE": "28.12%",
+        "D/E": "0.12",
+        "Profit Growth": "12.90%",
+        "Sales Growth": "16.20%",
+        "Operating Margin": "20.92%",
+        "Dividend Yield": "511.00%",
+        "Promoter Holding": "61.14%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.46",
+        "P/E Ratio": "8.53x",
+        "Debt to Equity": "0.12",
+        "Distance from 52 Week High": "12.35%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 33,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year.",
+          "Healthy ROE above 15%, showing consistent value creation.",
+          "Conservative capital leverage with comfortable debt coverage.",
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Steady profit growth",
+          "Solid return on equity",
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Subject to general industry market conditions"
+        ]
+      },
+      "health": {
+        "Financial Health": 94,
+        "Growth": 63,
+        "Valuation": 87,
+        "Momentum": 88,
+        "Risk": 5
+      },
+      "strengths": [
+        "Steady profit growth",
+        "Solid return on equity",
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Subject to general industry market conditions"
+      ]
+    },
+    "timestamp": 1784044129.8615894,
+    "is_live": true
+  },
+  "HDFCBANK": {
+    "data": {
+      "name": "HDFC Bank Limited",
+      "symbol": "HDFCBANK",
+      "yahooSymbol": "HDFCBANK.NS",
+      "is_live": true,
+      "price": 809.4,
+      "change": -8.55,
+      "dayChangePercent": -1.05,
+      "score": 10,
+      "rating": "High Risk",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "metrics": {
+        "CMP": "\u20b9809.40",
+        "Market Cap": "\u20b912.47 Lakh Cr",
+        "52W High": "\u20b91,020.50",
+        "52W Low": "\u20b9726.65",
+        "P/E": "18.23x",
+        "P/B": "2.13x",
+        "ROCE": "9.78%",
+        "ROE": "13.82%",
+        "D/E": "Not applicable",
+        "Profit Growth": "7.50%",
+        "Sales Growth": "-1.80%",
+        "Operating Margin": "40.54%",
+        "Dividend Yield": "159.00%",
+        "Promoter Holding": "0.15%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.67",
+        "P/E Ratio": "18.23x",
+        "Debt to Equity": "Not applicable",
+        "Distance from 52 Week High": "20.69%",
+        "CAR": "16.50%",
+        "Net NPA": "1.54%",
+        "AUM Growth": "20.50%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 10,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Stable operational parameters matching peer directories."
+        ],
+        "strengths": [
+          "Established market presence in its specific sector"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Slowing revenue growth",
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 65,
+        "Growth": 58,
+        "Valuation": 73,
+        "Momentum": 79,
+        "Risk": 25
+      },
+      "strengths": [
+        "Established market presence in its specific sector"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Slowing revenue growth",
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1784044113.791839,
+    "is_live": true
+  },
+  "ICICIBANK": {
+    "data": {
+      "name": "ICICI Bank Limited",
+      "symbol": "ICICIBANK",
+      "yahooSymbol": "ICICIBANK.NS",
+      "is_live": true,
+      "price": 1407.7,
+      "change": -1.8,
+      "dayChangePercent": -0.13,
+      "score": 38,
+      "rating": "Weak",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "metrics": {
+        "CMP": "\u20b91,407.70",
+        "Market Cap": "\u20b910.10 Lakh Cr",
+        "52W High": "\u20b91,500.00",
+        "52W Low": "\u20b91,187.60",
+        "P/E": "18.84x",
+        "P/B": "2.78x",
+        "ROCE": "12.40%",
+        "ROE": "16.36%",
+        "D/E": "Not applicable",
+        "Profit Growth": "8.40%",
+        "Sales Growth": "66.90%",
+        "Operating Margin": "33.29%",
+        "Dividend Yield": "85.00%",
+        "Promoter Holding": "3.01%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.85",
+        "P/E Ratio": "18.84x",
+        "Debt to Equity": "Not applicable",
+        "Distance from 52 Week High": "6.15%",
+        "CAR": "18.50%",
+        "Net NPA": "1.02%",
+        "AUM Growth": "10.50%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 38,
+        "rating": "Weak",
+        "isPartial": false,
+        "reasons": [
+          "Healthy price recovery, trading close to its 52-week high.",
+          "Healthy ROE above 15%, showing consistent value creation."
+        ],
+        "strengths": [
+          "Price near 52-week high",
+          "Solid return on equity"
+        ],
+        "weaknesses": [
+          "Subject to general industry market conditions"
+        ]
+      },
+      "health": {
+        "Financial Health": 65,
+        "Growth": 58,
+        "Valuation": 72,
+        "Momentum": 94,
+        "Risk": 25
+      },
+      "strengths": [
+        "Price near 52-week high",
+        "Solid return on equity"
+      ],
+      "weaknesses": [
+        "Subject to general industry market conditions"
+      ]
+    },
+    "timestamp": 1784044117.5223176,
+    "is_live": true
+  },
+  "ITC": {
+    "data": {
+      "name": "ITC Limited",
+      "symbol": "ITC",
+      "yahooSymbol": "ITC.NS",
+      "is_live": true,
+      "price": 275.55,
+      "change": -4.1,
+      "dayChangePercent": -1.47,
+      "score": 11,
+      "rating": "High Risk",
+      "sector": "Consumer Defensive",
+      "industry": "Tobacco",
+      "metrics": {
+        "CMP": "\u20b9275.55",
+        "Market Cap": "\u20b93.45 Lakh Cr",
+        "52W High": "\u20b9427.00",
+        "52W Low": "\u20b9275.00",
+        "P/E": "16.70x",
+        "P/B": "4.76x",
+        "ROCE": "38.34%",
+        "ROE": "29.34%",
+        "D/E": "3.29",
+        "Profit Growth": "-72.70%",
+        "Sales Growth": "-5.00%",
+        "Operating Margin": "36.41%",
+        "Dividend Yield": "568.00%",
+        "Promoter Holding": "27.18%",
+        "Promoter Pledging": "14.00%",
+        "Volume Ratio": "0.87",
+        "P/E Ratio": "16.70x",
+        "Debt to Equity": "3.29",
+        "Distance from 52 Week High": "35.47%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 11,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Healthy ROE above 15%, showing consistent value creation."
+        ],
+        "strengths": [
+          "Solid return on equity"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Contracting quarterly profit margins",
+          "Slowing revenue growth"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 10,
+        "Valuation": 75,
+        "Momentum": 65,
+        "Risk": 100
+      },
+      "strengths": [
+        "Solid return on equity"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Contracting quarterly profit margins",
+        "Slowing revenue growth"
+      ]
+    },
+    "timestamp": 1784044119.5558276,
+    "is_live": true
+  },
+  "INDIANB": {
+    "data": {
+      "name": "Indian Bank",
+      "symbol": "INDIANB",
+      "yahooSymbol": "INDIANB.NS",
+      "is_live": true,
+      "price": 798.95,
+      "change": -16.15,
+      "dayChangePercent": -1.98,
+      "score": 12,
+      "rating": "High Risk",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "metrics": {
+        "Current Price": "\u20b9798.95",
+        "Market Cap": "\u20b91.08 Lakh Cr",
+        "P/E Ratio": "9.19x",
+        "P/B Ratio": "1.34x",
+        "ROCE": "Not available",
+        "ROE": "15.44%",
+        "Debt to Equity": "Not available",
+        "EPS": "\u20b986.89",
+        "Dividend Yield": "228.00%",
+        "Profit Growth": "6.40%",
+        "Sales Growth": "1.50%",
+        "Operating Margin": "46.92%",
+        "Net Margin": "34.17%",
+        "Book Value": "\u20b9594.25",
+        "52 Week High": "\u20b91,000.90",
+        "52 Week Low": "\u20b9606.00",
+        "Distance from 52 Week High": "20.18%",
+        "Average Volume": "3,147,520",
+        "Sector": "Financial Services",
+        "Industry": "Banks - Regional",
+        "Promoter Holding": "75.93%",
+        "Institutional Holding": "17.11%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 12,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Healthy ROE above 15%, showing consistent value creation.",
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Solid return on equity",
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion"
+        ]
+      },
+      "health": {
+        "Financial Health": 65,
+        "Growth": 56,
+        "Valuation": 86,
+        "Momentum": 80,
+        "Risk": 25
+      },
+      "strengths": [
+        "Solid return on equity",
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion"
+      ]
+    },
+    "timestamp": 1783142435.8554318,
+    "is_live": true
+  },
+  "INFY": {
+    "data": {
+      "name": "Infosys Limited",
+      "symbol": "INFY",
+      "yahooSymbol": "INFY.NS",
+      "is_live": true,
+      "price": 1092.9,
+      "change": -9.7,
+      "dayChangePercent": -0.88,
+      "score": 33,
+      "rating": "High Risk",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "metrics": {
+        "CMP": "\u20b91,092.90",
+        "Market Cap": "\u20b94.43 Lakh Cr",
+        "52W High": "\u20b91,728.00",
+        "52W Low": "\u20b9982.40",
+        "P/E": "14.47x",
+        "P/B": "4.77x",
+        "ROCE": "0.45%",
+        "ROE": "31.44%",
+        "D/E": "0.10",
+        "Profit Growth": "11.80%",
+        "Sales Growth": "6.60%",
+        "Operating Margin": "20.93%",
+        "Dividend Yield": "468.00%",
+        "Promoter Holding": "16.36%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.99",
+        "P/E Ratio": "14.47x",
+        "Debt to Equity": "0.10",
+        "Distance from 52 Week High": "36.75%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 33,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Steady net earnings expansion exceeding 10% year-on-year.",
+          "Exceptional ROE (>30%) indicates supreme shareholder value creation.",
+          "Conservative capital leverage with comfortable debt coverage.",
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Steady profit growth",
+          "Excellent shareholder returns (ROE)",
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion"
+        ]
+      },
+      "health": {
+        "Financial Health": 95,
+        "Growth": 62,
+        "Valuation": 78,
+        "Momentum": 63,
+        "Risk": 5
+      },
+      "strengths": [
+        "Steady profit growth",
+        "Excellent shareholder returns (ROE)",
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion"
+      ]
+    },
+    "timestamp": 1784044111.7639873,
+    "is_live": true
+  },
+  "LT": {
+    "data": {
+      "name": "Larsen & Toubro Limited",
+      "symbol": "LT",
+      "yahooSymbol": "LT.NS",
+      "is_live": true,
+      "price": 3848.7,
+      "change": -79.8,
+      "dayChangePercent": -2.03,
+      "score": 22,
+      "rating": "High Risk",
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "metrics": {
+        "CMP": "\u20b93,848.70",
+        "Market Cap": "\u20b95.29 Lakh Cr",
+        "52W High": "\u20b94,440.00",
+        "52W Low": "\u20b93,288.10",
+        "P/E": "33.10x",
+        "P/B": "4.84x",
+        "ROCE": "13.30%",
+        "ROE": "16.95%",
+        "D/E": "0.98",
+        "Profit Growth": "-34.50%",
+        "Sales Growth": "11.70%",
+        "Operating Margin": "10.71%",
+        "Dividend Yield": "97.00%",
+        "Promoter Holding": "18.09%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "1.01",
+        "P/E Ratio": "33.10x",
+        "Debt to Equity": "0.98",
+        "Distance from 52 Week High": "13.32%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 22,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Healthy ROE above 15%, showing consistent value creation."
+        ],
+        "strengths": [
+          "Solid return on equity"
+        ],
+        "weaknesses": [
+          "Contracting quarterly profit margins"
+        ]
+      },
+      "health": {
+        "Financial Health": 51,
+        "Growth": 16,
+        "Valuation": 50,
+        "Momentum": 87,
+        "Risk": 34
+      },
+      "strengths": [
+        "Solid return on equity"
+      ],
+      "weaknesses": [
+        "Contracting quarterly profit margins"
+      ]
+    },
+    "timestamp": 1784044121.5783014,
+    "is_live": true
+  },
+  "MCX": {
+    "data": {
+      "name": "Multi Commodity Exchange of India Limited",
+      "symbol": "MCX",
+      "yahooSymbol": "MCX.NS",
+      "is_live": true,
+      "price": 2750.2,
+      "change": -63.8,
+      "dayChangePercent": -2.27,
+      "score": 56,
+      "rating": "Average",
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "metrics": {
+        "Current Price": "\u20b92,750.20",
+        "Market Cap": "\u20b969,996 Cr",
+        "P/E Ratio": "52.54x",
+        "P/B Ratio": "16.63x",
+        "ROCE": "Not available",
+        "ROE": "37.88%",
+        "Debt to Equity": "0.11",
+        "EPS": "\u20b952.34",
+        "Dividend Yield": "21.00%",
+        "Profit Growth": "291.20%",
+        "Sales Growth": "200.00%",
+        "Operating Margin": "73.86%",
+        "Net Margin": "54.82%",
+        "Book Value": "\u20b9165.34",
+        "52 Week High": "\u20b93,480.00",
+        "52 Week Low": "\u20b91,460.80",
+        "Distance from 52 Week High": "20.97%",
+        "Average Volume": "3,447,635",
+        "Sector": "Financial Services",
+        "Industry": "Financial Data & Stock Exchanges",
+        "Promoter Holding": "15.05%",
+        "Institutional Holding": "49.91%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 56,
+        "rating": "Average",
+        "isPartial": false,
+        "reasons": [
+          "Double-digit expansion with profit growth >30% and revenue growth >15%.",
+          "Exceptional ROE (>30%) indicates supreme shareholder value creation.",
+          "Conservative capital leverage with comfortable debt coverage."
+        ],
+        "strengths": [
+          "Healthy revenue growth",
+          "Strong profitability growth",
+          "Excellent shareholder returns (ROE)"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Expensive valuation multiples P/E > 45"
+        ]
+      },
+      "health": {
+        "Financial Health": 94,
+        "Growth": 100,
+        "Valuation": 21,
+        "Momentum": 79,
+        "Risk": 5
+      },
+      "strengths": [
+        "Healthy revenue growth",
+        "Strong profitability growth",
+        "Excellent shareholder returns (ROE)"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Expensive valuation multiples P/E > 45"
+      ]
+    },
+    "timestamp": 1783312139.00695,
+    "is_live": true
+  },
+  "NAM-INDIA": {
+    "data": {
+      "name": "Nippon Life India Asset Management Limited",
+      "symbol": "NAM-INDIA",
+      "yahooSymbol": "NAM-INDIA.NS",
+      "is_live": true,
+      "price": 1218.2,
+      "change": 5.0,
+      "dayChangePercent": 0.41,
+      "score": 67,
+      "rating": "Good",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "metrics": {
+        "Current Price": "\u20b91,218.20",
+        "Market Cap": "\u20b977,879 Cr",
+        "P/E Ratio": "51.55x",
+        "P/B Ratio": "16.68x",
+        "ROCE": "Not available",
+        "ROE": "34.48%",
+        "Debt to Equity": "1.62",
+        "EPS": "\u20b923.63",
+        "Dividend Yield": "176.00%",
+        "Profit Growth": "27.50%",
+        "Sales Growth": "19.60%",
+        "Operating Margin": "65.19%",
+        "Net Margin": "52.14%",
+        "Book Value": "\u20b973.01",
+        "52 Week High": "\u20b91,233.50",
+        "52 Week Low": "\u20b9772.15",
+        "Distance from 52 Week High": "1.24%",
+        "Average Volume": "1,218,771",
+        "Sector": "Financial Services",
+        "Industry": "Asset Management",
+        "Promoter Holding": "0.53%",
+        "Institutional Holding": "89.63%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 67,
+        "rating": "Good",
+        "isPartial": false,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year.",
+          "Exceptional ROE (>30%) indicates supreme shareholder value creation."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Steady profit growth",
+          "Excellent shareholder returns (ROE)"
+        ],
+        "weaknesses": [
+          "High debt-to-equity ratio increases operational risk",
+          "Expensive valuation multiples P/E > 45"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 78,
+        "Valuation": 23,
+        "Momentum": 99,
+        "Risk": 57
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Steady profit growth",
+        "Excellent shareholder returns (ROE)"
+      ],
+      "weaknesses": [
+        "High debt-to-equity ratio increases operational risk",
+        "Expensive valuation multiples P/E > 45"
+      ]
+    },
+    "timestamp": 1783166874.7889507,
+    "is_live": true
+  },
+  "NUVAMA": {
+    "data": {
+      "name": "Nuvama Wealth Management Limited",
+      "symbol": "NUVAMA",
+      "yahooSymbol": "NUVAMA.NS",
+      "is_live": true,
+      "price": 1887.5,
+      "change": 68.4,
+      "dayChangePercent": 3.76,
+      "score": 44,
+      "rating": "Weak",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "metrics": {
+        "Current Price": "\u20b91,887.50",
+        "Market Cap": "\u20b934,452 Cr",
+        "P/E Ratio": "33.69x",
+        "P/B Ratio": "8.34x",
+        "ROCE": "Not available",
+        "ROE": "27.32%",
+        "Debt to Equity": "2.82",
+        "EPS": "\u20b956.03",
+        "Dividend Yield": "148.00%",
+        "Profit Growth": "4.30%",
+        "Sales Growth": "6.20%",
+        "Operating Margin": "33.10%",
+        "Net Margin": "28.49%",
+        "Book Value": "\u20b9226.45",
+        "52 Week High": "\u20b91,955.00",
+        "52 Week Low": "\u20b91,096.90",
+        "Distance from 52 Week High": "3.45%",
+        "Average Volume": "570,900",
+        "Sector": "Financial Services",
+        "Industry": "Asset Management",
+        "Promoter Holding": "58.92%",
+        "Institutional Holding": "18.42%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 44,
+        "rating": "Weak",
+        "isPartial": false,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Healthy ROE above 15%, showing consistent value creation."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Solid return on equity"
+        ],
+        "weaknesses": [
+          "High debt-to-equity ratio increases operational risk"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 54,
+        "Valuation": 49,
+        "Momentum": 97,
+        "Risk": 99
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Solid return on equity"
+      ],
+      "weaknesses": [
+        "High debt-to-equity ratio increases operational risk"
+      ]
+    },
+    "timestamp": 1783143958.5801926,
+    "is_live": true
+  },
+  "OBEROIRLTY": {
+    "data": {
+      "name": "Oberoi Realty Limited",
+      "symbol": "OBEROIRLTY",
+      "yahooSymbol": "OBEROIRLTY.NS",
+      "is_live": true,
+      "price": 1916.5,
+      "change": -8.7,
+      "dayChangePercent": -0.45,
+      "score": 67,
+      "rating": "Good",
+      "sector": "Real Estate",
+      "industry": "Real Estate - Development",
+      "metrics": {
+        "CMP": "\u20b91,916.50",
+        "Market Cap": "\u20b969,684 Cr",
+        "52W High": "\u20b91,986.10",
+        "52W Low": "\u20b91,391.20",
+        "P/E": "27.81x",
+        "P/B": "3.89x",
+        "ROCE": "15.37%",
+        "ROE": "14.91%",
+        "D/E": "0.16",
+        "Profit Growth": "62.40%",
+        "Sales Growth": "52.10%",
+        "Operating Margin": "53.07%",
+        "Dividend Yield": "42.00%",
+        "Promoter Holding": "67.70%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "1.22",
+        "P/E Ratio": "27.81x",
+        "Debt to Equity": "0.16",
+        "Distance from 52 Week High": "3.50%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 67,
+        "rating": "Good",
+        "isPartial": false,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Double-digit expansion with profit growth >30% and revenue growth >15%.",
+          "Conservative capital leverage with comfortable debt coverage."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Healthy revenue growth",
+          "Strong profitability growth"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 92,
+        "Growth": 100,
+        "Valuation": 58,
+        "Momentum": 96,
+        "Risk": 6
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Healthy revenue growth",
+        "Strong profitability growth"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1784051211.3274605,
+    "is_live": true
+  },
+  "PAYTM": {
+    "data": {
+      "name": "One97 Communications Limited",
+      "symbol": "PAYTM",
+      "yahooSymbol": "PAYTM.NS",
+      "is_live": true,
+      "price": 1221.4,
+      "change": 8.0,
+      "dayChangePercent": 0.66,
+      "score": 38,
+      "rating": "Weak",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "metrics": {
+        "Current Price": "\u20b91,221.40",
+        "Market Cap": "\u20b978,211 Cr",
+        "P/E Ratio": "142.85x",
+        "P/B Ratio": "4.89x",
+        "ROCE": "Not available",
+        "ROE": "3.56%",
+        "Debt to Equity": "1.07",
+        "EPS": "\u20b98.55",
+        "Dividend Yield": "Not available",
+        "Profit Growth": "Not available",
+        "Sales Growth": "18.40%",
+        "Operating Margin": "0.00%",
+        "Net Margin": "6.55%",
+        "Book Value": "\u20b9249.97",
+        "52 Week High": "\u20b91,381.80",
+        "52 Week Low": "\u20b9896.10",
+        "Distance from 52 Week High": "11.61%",
+        "Average Volume": "2,759,054",
+        "Sector": "Technology",
+        "Industry": "Software - Infrastructure",
+        "Promoter Holding": "27.97%",
+        "Institutional Holding": "46.90%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 38,
+        "rating": "Weak",
+        "isPartial": true,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Strong revenue expansion exceeding 15%."
+        ],
+        "strengths": [
+          "Rising sales demand"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)",
+          "Expensive valuation multiples P/E > 45"
+        ]
+      },
+      "health": {
+        "Financial Health": 46,
+        "Growth": 50,
+        "Valuation": 10,
+        "Momentum": 88,
+        "Risk": 37
+      },
+      "strengths": [
+        "Rising sales demand"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)",
+        "Expensive valuation multiples P/E > 45"
+      ]
+    },
+    "timestamp": 1783142420.722618,
+    "is_live": true
+  },
+  "PFC": {
+    "data": {
+      "name": "Power Finance Corporation Limited",
+      "symbol": "PFC",
+      "yahooSymbol": "PFC.NS",
+      "is_live": true,
+      "price": 425.8,
+      "change": -4.25,
+      "dayChangePercent": -0.99,
+      "score": 33,
+      "rating": "High Risk",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "metrics": {
+        "Current Price": "\u20b9425.80",
+        "Market Cap": "\u20b91.41 Lakh Cr",
+        "P/E Ratio": "5.43x",
+        "P/B Ratio": "1.06x",
+        "ROCE": "Not available",
+        "ROE": "20.47%",
+        "Debt to Equity": "5.86",
+        "EPS": "\u20b978.47",
+        "Dividend Yield": "371.00%",
+        "Profit Growth": "10.80%",
+        "Sales Growth": "-15.40%",
+        "Operating Margin": "93.32%",
+        "Net Margin": "54.30%",
+        "Book Value": "\u20b9402.63",
+        "52 Week High": "\u20b9486.50",
+        "52 Week Low": "\u20b9329.90",
+        "Distance from 52 Week High": "12.48%",
+        "Average Volume": "7,284,793",
+        "Sector": "Financial Services",
+        "Industry": "Credit Services",
+        "Promoter Holding": "56.00%",
+        "Institutional Holding": "24.90%"
+      },
+      "has_nulls": true,
+      "analysis": {
+        "score": 33,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year.",
+          "Healthy ROE above 15%, showing consistent value creation.",
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Steady profit growth",
+          "Solid return on equity",
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "High debt-to-equity ratio increases operational risk"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 61,
+        "Valuation": 92,
+        "Momentum": 88,
+        "Risk": 100
+      },
+      "strengths": [
+        "Steady profit growth",
+        "Solid return on equity",
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "High debt-to-equity ratio increases operational risk"
+      ]
+    },
+    "timestamp": 1783256190.4725542,
+    "is_live": true
+  },
+  "RELIANCE": {
+    "data": {
+      "name": "Reliance Industries Limited",
+      "symbol": "RELIANCE",
+      "yahooSymbol": "RELIANCE.NS",
+      "is_live": true,
+      "price": 1293.0,
+      "change": -3.9,
+      "dayChangePercent": -0.3,
+      "score": 10,
+      "rating": "High Risk",
+      "sector": "Energy",
+      "industry": "Oil & Gas Refining & Marketing",
+      "metrics": {
+        "CMP": "\u20b91,293.00",
+        "Market Cap": "\u20b917.50 Lakh Cr",
+        "52W High": "\u20b91,611.80",
+        "52W Low": "\u20b91,253.20",
+        "P/E": "21.67x",
+        "P/B": "1.94x",
+        "ROCE": "8.10%",
+        "ROE": "9.14%",
+        "D/E": "0.37",
+        "Profit Growth": "-12.60%",
+        "Sales Growth": "12.50%",
+        "Operating Margin": "9.98%",
+        "Dividend Yield": "46.00%",
+        "Promoter Holding": "51.18%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.78",
+        "P/E Ratio": "21.67x",
+        "Debt to Equity": "0.37",
+        "Distance from 52 Week High": "19.78%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 10,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Conservative capital leverage with comfortable debt coverage."
+        ],
+        "strengths": [
+          "Established market presence in its specific sector"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Contracting quarterly profit margins",
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 82,
+        "Growth": 37,
+        "Valuation": 67,
+        "Momentum": 80,
+        "Risk": 13
+      },
+      "strengths": [
+        "Established market presence in its specific sector"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Contracting quarterly profit margins",
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1784044107.0851636,
+    "is_live": true
+  },
+  "SBIN": {
+    "data": {
+      "name": "State Bank of India",
+      "symbol": "SBIN",
+      "yahooSymbol": "SBIN.NS",
+      "is_live": true,
+      "price": 1015.4,
+      "change": -21.6,
+      "dayChangePercent": -2.08,
+      "score": 12,
+      "rating": "High Risk",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "metrics": {
+        "CMP": "\u20b91,015.40",
+        "Market Cap": "\u20b99.37 Lakh Cr",
+        "52W High": "\u20b91,234.70",
+        "52W Low": "\u20b9786.55",
+        "P/E": "11.13x",
+        "P/B": "1.57x",
+        "ROCE": "7.49%",
+        "ROE": "15.48%",
+        "D/E": "Not applicable",
+        "Profit Growth": "-3.10%",
+        "Sales Growth": "7.10%",
+        "Operating Margin": "28.96%",
+        "Dividend Yield": "167.00%",
+        "Promoter Holding": "57.00%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.75",
+        "P/E Ratio": "11.13x",
+        "Debt to Equity": "Not applicable",
+        "Distance from 52 Week High": "17.76%",
+        "CAR": "16.50%",
+        "Net NPA": "1.48%",
+        "AUM Growth": "20.50%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 12,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Healthy ROE above 15%, showing consistent value creation.",
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Solid return on equity",
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Contracting quarterly profit margins"
+        ]
+      },
+      "health": {
+        "Financial Health": 65,
+        "Growth": 47,
+        "Valuation": 83,
+        "Momentum": 82,
+        "Risk": 25
+      },
+      "strengths": [
+        "Solid return on equity",
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Contracting quarterly profit margins"
+      ]
+    },
+    "timestamp": 1784044115.6623435,
+    "is_live": true
+  },
+  "TCS": {
+    "data": {
+      "name": "Tata Consultancy Services Limited",
+      "symbol": "TCS",
+      "yahooSymbol": "TCS.NS",
+      "is_live": true,
+      "price": 2200.6,
+      "change": 19.1,
+      "dayChangePercent": 0.88,
+      "score": 22,
+      "rating": "High Risk",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "metrics": {
+        "CMP": "\u20b92,200.60",
+        "Market Cap": "\u20b97.96 Lakh Cr",
+        "52W High": "\u20b93,350.00",
+        "52W Low": "\u20b91,976.80",
+        "P/E": "15.17x",
+        "P/B": "7.42x",
+        "ROCE": "55.76%",
+        "ROE": "47.74%",
+        "D/E": "0.10",
+        "Profit Growth": "4.60%",
+        "Sales Growth": "13.90%",
+        "Operating Margin": "23.96%",
+        "Dividend Yield": "298.00%",
+        "Promoter Holding": "71.80%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "1.92",
+        "P/E Ratio": "15.17x",
+        "Debt to Equity": "0.10",
+        "Distance from 52 Week High": "34.31%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 22,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Exceptional ROE (>30%) indicates supreme shareholder value creation.",
+          "Conservative capital leverage with comfortable debt coverage."
+        ],
+        "strengths": [
+          "Excellent shareholder returns (ROE)"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion"
+        ]
+      },
+      "health": {
+        "Financial Health": 95,
+        "Growth": 55,
+        "Valuation": 77,
+        "Momentum": 66,
+        "Risk": 5
+      },
+      "strengths": [
+        "Excellent shareholder returns (ROE)"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion"
+      ]
+    },
+    "timestamp": 1784044109.6639738,
+    "is_live": true
+  },
+  "TATAELXSI": {
+    "data": {
+      "name": "Tata Elxsi Limited",
+      "symbol": "TATAELXSI",
+      "yahooSymbol": "TATAELXSI.NS",
+      "is_live": true,
+      "price": 3697.3,
+      "change": -126.3,
+      "dayChangePercent": -3.3,
+      "score": 33,
+      "rating": "High Risk",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "metrics": {
+        "CMP": "\u20b93,697.30",
+        "Market Cap": "\u20b923,034 Cr",
+        "52W High": "\u20b96,439.50",
+        "52W Low": "\u20b93,562.00",
+        "P/E": "35.42x",
+        "P/B": "7.57x",
+        "ROCE": "28.48%",
+        "ROE": "21.30%",
+        "D/E": "0.05",
+        "Profit Growth": "27.80%",
+        "Sales Growth": "8.30%",
+        "Operating Margin": "24.12%",
+        "Dividend Yield": "196.00%",
+        "Promoter Holding": "44.88%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "1.61",
+        "P/E Ratio": "35.42x",
+        "Debt to Equity": "0.05",
+        "Distance from 52 Week High": "42.58%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 33,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Steady net earnings expansion exceeding 10% year-on-year.",
+          "Healthy ROE above 15%, showing consistent value creation.",
+          "Virtually debt-free balance sheet (Debt/Equity under 0.1)."
+        ],
+        "strengths": [
+          "Steady profit growth",
+          "Solid return on equity",
+          "Low debt status"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion"
+        ]
+      },
+      "health": {
+        "Financial Health": 98,
+        "Growth": 78,
+        "Valuation": 47,
+        "Momentum": 57,
+        "Risk": 5
+      },
+      "strengths": [
+        "Steady profit growth",
+        "Solid return on equity",
+        "Low debt status"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion"
+      ]
+    },
+    "timestamp": 1784044172.4264307,
+    "is_live": true
+  },
+  "TATASTEEL": {
+    "data": {
+      "name": "Tata Steel Limited",
+      "symbol": "TATASTEEL",
+      "yahooSymbol": "TATASTEEL.NS",
+      "is_live": true,
+      "price": 188.27,
+      "change": 1.16,
+      "dayChangePercent": 0.62,
+      "score": 11,
+      "rating": "High Risk",
+      "sector": "Basic Materials",
+      "industry": "Steel",
+      "metrics": {
+        "CMP": "\u20b9188.27",
+        "Market Cap": "\u20b92.35 Lakh Cr",
+        "52W High": "\u20b9224.40",
+        "52W Low": "\u20b9152.51",
+        "P/E": "21.79x",
+        "P/B": "2.30x",
+        "ROCE": "11.58%",
+        "ROE": "11.16%",
+        "D/E": "0.89",
+        "Profit Growth": "125.20%",
+        "Sales Growth": "12.50%",
+        "Operating Margin": "9.70%",
+        "Dividend Yield": "209.00%",
+        "Promoter Holding": "35.54%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.80",
+        "P/E Ratio": "21.79x",
+        "Debt to Equity": "0.89",
+        "Distance from 52 Week High": "16.10%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 11,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Steady net earnings expansion exceeding 10% year-on-year."
+        ],
+        "strengths": [
+          "Steady profit growth"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 56,
+        "Growth": 100,
+        "Valuation": 67,
+        "Momentum": 84,
+        "Risk": 31
+      },
+      "strengths": [
+        "Steady profit growth"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1784044125.6968327,
+    "is_live": true
+  },
+  "TITAN": {
+    "data": {
+      "name": "Titan Company Limited",
+      "symbol": "TITAN",
+      "yahooSymbol": "TITAN.NS",
+      "is_live": true,
+      "price": 4573.7,
+      "change": -27.8,
+      "dayChangePercent": -0.6,
+      "score": 89,
+      "rating": "Strong",
+      "sector": "Consumer Cyclical",
+      "industry": "Luxury Goods",
+      "metrics": {
+        "CMP": "\u20b94,573.70",
+        "Market Cap": "\u20b94.06 Lakh Cr",
+        "52W High": "\u20b94,679.80",
+        "52W Low": "\u20b93,303.10",
+        "P/E": "80.16x",
+        "P/B": "25.86x",
+        "ROCE": "12.02%",
+        "ROE": "37.13%",
+        "D/E": "1.95",
+        "Profit Growth": "35.10%",
+        "Sales Growth": "80.50%",
+        "Operating Margin": "6.36%",
+        "Dividend Yield": "33.00%",
+        "Promoter Holding": "58.75%",
+        "Promoter Pledging": "12.00%",
+        "Volume Ratio": "0.55",
+        "P/E Ratio": "80.16x",
+        "Debt to Equity": "1.95",
+        "Distance from 52 Week High": "2.27%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 89,
+        "rating": "Strong",
+        "isPartial": false,
+        "reasons": [
+          "Strong price momentum, trading within 5% of its 52-week high.",
+          "Double-digit expansion with profit growth >30% and revenue growth >15%.",
+          "Exceptional ROE (>30%) indicates supreme shareholder value creation."
+        ],
+        "strengths": [
+          "Strong bullish price momentum",
+          "Healthy revenue growth",
+          "Strong profitability growth",
+          "Excellent shareholder returns (ROE)"
+        ],
+        "weaknesses": [
+          "High debt-to-equity ratio increases operational risk",
+          "Expensive valuation multiples P/E > 45"
+        ]
+      },
+      "health": {
+        "Financial Health": 20,
+        "Growth": 85,
+        "Valuation": 10,
+        "Momentum": 98,
+        "Risk": 68
+      },
+      "strengths": [
+        "Strong bullish price momentum",
+        "Healthy revenue growth",
+        "Strong profitability growth",
+        "Excellent shareholder returns (ROE)"
+      ],
+      "weaknesses": [
+        "High debt-to-equity ratio increases operational risk",
+        "Expensive valuation multiples P/E > 45"
+      ]
+    },
+    "timestamp": 1784044131.9085894,
+    "is_live": true
+  },
+  "ULTRACEMCO": {
+    "data": {
+      "name": "UltraTech Cement Limited",
+      "symbol": "ULTRACEMCO",
+      "yahooSymbol": "ULTRACEMCO.NS",
+      "is_live": true,
+      "price": 11496.0,
+      "change": -75.0,
+      "dayChangePercent": -0.65,
+      "score": 22,
+      "rating": "High Risk",
+      "sector": "Basic Materials",
+      "industry": "Building Materials",
+      "metrics": {
+        "CMP": "\u20b911,496.00",
+        "Market Cap": "\u20b93.38 Lakh Cr",
+        "52W High": "\u20b913,110.00",
+        "52W Low": "\u20b910,325.00",
+        "P/E": "41.40x",
+        "P/B": "4.69x",
+        "ROCE": "15.73%",
+        "ROE": "10.59%",
+        "D/E": "0.29",
+        "Profit Growth": "45.30%",
+        "Sales Growth": "3.00%",
+        "Operating Margin": "17.02%",
+        "Dividend Yield": "67.00%",
+        "Promoter Holding": "61.74%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "1.23",
+        "P/E Ratio": "41.40x",
+        "Debt to Equity": "0.29",
+        "Distance from 52 Week High": "12.31%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 22,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Moderate price recovery, within 15% of 52-week high.",
+          "Steady net earnings expansion exceeding 10% year-on-year.",
+          "Conservative capital leverage with comfortable debt coverage."
+        ],
+        "strengths": [
+          "Steady profit growth"
+        ],
+        "weaknesses": [
+          "Weak shareholder returns (ROE < 15%)"
+        ]
+      },
+      "health": {
+        "Financial Health": 86,
+        "Growth": 95,
+        "Valuation": 38,
+        "Momentum": 88,
+        "Risk": 10
+      },
+      "strengths": [
+        "Steady profit growth"
+      ],
+      "weaknesses": [
+        "Weak shareholder returns (ROE < 15%)"
+      ]
+    },
+    "timestamp": 1784044133.9927642,
+    "is_live": true
+  },
+  "WIPRO": {
+    "data": {
+      "name": "Wipro Limited",
+      "symbol": "WIPRO",
+      "yahooSymbol": "WIPRO.NS",
+      "is_live": true,
+      "price": 177.14,
+      "change": -1.29,
+      "dayChangePercent": -0.72,
+      "score": 11,
+      "rating": "High Risk",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "metrics": {
+        "CMP": "\u20b9177.14",
+        "Market Cap": "\u20b91.75 Lakh Cr",
+        "52W High": "\u20b9273.10",
+        "52W Low": "\u20b9169.00",
+        "P/E": "13.86x",
+        "P/B": "2.10x",
+        "ROCE": "15.32%",
+        "ROE": "15.44%",
+        "D/E": "0.23",
+        "Profit Growth": "-1.60%",
+        "Sales Growth": "7.70%",
+        "Operating Margin": "17.18%",
+        "Dividend Yield": "953.00%",
+        "Promoter Holding": "72.70%",
+        "Promoter Pledging": "0.00%",
+        "Volume Ratio": "0.52",
+        "P/E Ratio": "13.86x",
+        "Debt to Equity": "0.23",
+        "Distance from 52 Week High": "35.14%"
+      },
+      "has_nulls": false,
+      "analysis": {
+        "score": 11,
+        "rating": "High Risk",
+        "isPartial": false,
+        "reasons": [
+          "Healthy ROE above 15%, showing consistent value creation.",
+          "Conservative capital leverage with comfortable debt coverage.",
+          "Trading at an attractive P/E multiple relative to earnings."
+        ],
+        "strengths": [
+          "Solid return on equity",
+          "Attractive low valuation multiple"
+        ],
+        "weaknesses": [
+          "Significant pullback from 52-week high suggests price exhaustion",
+          "Contracting quarterly profit margins"
+        ]
+      },
+      "health": {
+        "Financial Health": 88,
+        "Growth": 48,
+        "Valuation": 79,
+        "Momentum": 65,
+        "Risk": 8
+      },
+      "strengths": [
+        "Solid return on equity",
+        "Attractive low valuation multiple"
+      ],
+      "weaknesses": [
+        "Significant pullback from 52-week high suggests price exhaustion",
+        "Contracting quarterly profit margins"
+      ]
+    },
+    "timestamp": 1784044123.7244434,
+    "is_live": true
+  }
+}

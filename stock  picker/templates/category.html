@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block head %}
+<title>{{ category_name }} Stocks | Index Directory | StockScore</title>
+<meta name="description" content="Explore Indian companies matching the {{ category_name }} stock criteria from the Nifty 500. View details, prices, and StockScore ratings.">
+<link rel="canonical" href="http://127.0.0.1:3000/category/{{ category_slug }}">
+{% endblock %}
+
+{% block content %}
+<div class="stock-view" style="display: block; padding-bottom: 60px;">
+  
+  <!-- Breadcrumbs -->
+  <div style="font-size: 13.5px; color: var(--text-tertiary); margin-bottom: 20px; display: flex; gap: 8px;">
+    <a href="/" style="color: var(--text-secondary);">Home</a>
+    <span>/</span>
+    <span style="font-weight: 600; color: var(--text-primary);">Categories</span>
+    <span>/</span>
+    <span>{{ category_name }}</span>
+  </div>
+
+  <div class="stock-header" style="flex-direction: column; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 32px; margin-bottom: 32px;">
+    <h1 class="stock-name" style="font-size: 32px;">{{ category_name }} Stocks</h1>
+    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; max-width: 780px;">
+      {{ category_desc }} All matching stocks from the NSE 500 database are listed below, ordered by their StockScore. Click on any symbol to load their live metrics.
+    </p>
+  </div>
+
+  <div class="metrics-section">
+    <h3 class="section-title-simple" style="margin-bottom: 20px;">{{ constituents | length }} Match Findings</h3>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;">
+      {% for stock in constituents %}
+        <a href="/stocks/{{ stock.symbol }}" class="similar-item" style="display: flex; align-items: center; justify-content: space-between; text-decoration: none; padding: 16px; border-radius: 12px; transition: all var(--transition-fast);">
+          <div class="similar-name-symbol">
+            <span class="similar-symbol" style="font-size: 15px; font-weight: 700; color: var(--text-primary);">{{ stock.symbol }}</span>
+            <span class="similar-name" style="font-size: 12px; color: var(--text-secondary); max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">{{ stock.name }}</span>
+          </div>
+          <div class="similar-price-group" style="text-align: right; display: flex; align-items: center; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <span style="font-size: 13px; font-weight: 600;">₹{{ stock.price }}</span>
+              <span class="similar-change {{ 'positive' if stock.change >= 0 else 'negative' }}" style="font-size: 10px;">{{ '+' if stock.change >= 0 else '' }}{{ stock.change }}%</span>
+            </div>
+            <span class="rating-badge {% if stock.is_live %}{% if stock.score >= 80 %}strong{% elif stock.score >= 65 %}good{% else %}average{% endif %}{% endif %}" style="font-size: 12px; padding: 3px 10px;">{{ stock.score if stock.is_live else '--' }}</span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

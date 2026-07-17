@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research any NSE stock in seconds. StockScore provides clean, beginner-friendly financial analysis, simple scores, strengths, weaknesses, and key metrics.">
+  <title>StockScore — Research NSE Stocks in Seconds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header>
+      <div class="logo-container" id="logo-home-trigger">
+        <div class="logo-icon">S</div>
+        <h1 class="brand-name">StockScore</h1>
+      </div>
+      
+      <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light mode">
+        <!-- Moon Icon (Default for Light theme) -->
+        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+        </svg>
+        <!-- Sun Icon (Hidden by default) -->
+        <svg id="theme-icon-sun" style="display: none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M4.929 4.929l1.591 1.591m10.962 10.962l1.591 1.591M3.75 12h2.25m13.5 0h2.25M4.929 19.071l1.591-1.591m10.962-10.962l1.591-1.591M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+      <!-- ================= HOMEPAGE VIEW ================= -->
+      <section id="home-view" class="view-state active">
+        <div class="home-view">
+          <h2 class="home-tagline">Research any NSE stock in seconds.</h2>
+          
+          <div class="search-wrapper">
+            <div class="search-input-container">
+              <span class="search-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.604 10.604Z" />
+                </svg>
+              </span>
+              <input type="text" id="home-search-input" class="main-search-input" placeholder="Search any NSE 500 stock..." autocomplete="off">
+            </div>
+
+            <!-- Autocomplete suggestions dropdown -->
+            <div id="autocomplete-results" class="autocomplete-panel">
+              <!-- Dynamically populated via Javascript -->
+            </div>
+          </div>
+
+          <!-- Popular Stocks -->
+          <div class="popular-section">
+            <h3 class="popular-title">Popular Stocks</h3>
+            <div class="popular-list" id="popular-stocks-list">
+              <!-- Populated via Javascript -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= STOCK DETAILS VIEW ================= -->
+      <section id="stock-view" class="view-state">
+        <div class="stock-view">
+          
+          <!-- Stock Header Navigation -->
+          <div class="stock-navigation">
+            <button class="back-btn" id="back-to-home-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+              </svg>
+              Back to search
+            </button>
+
+            <!-- Header Quick Search -->
+            <div class="header-search-container">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.604 10.604Z" />
+              </svg>
+              <input type="text" id="header-search-input" class="header-search-input" placeholder="Search another stock..." autocomplete="off">
+              <!-- Floating autocomplete for header search -->
+              <div id="header-autocomplete-results" class="autocomplete-panel"></div>
+            </div>
+          </div>
+
+          <!-- Top section: Stock Identification & Giant Score -->
+          <div class="stock-header">
+            <div class="stock-identity-group">
+              <div class="stock-name-symbol">
+                <h2 class="stock-name" id="detail-name">Reliance Industries Ltd</h2>
+                <span class="stock-symbol" id="detail-symbol">RELIANCE</span>
+              </div>
+              <div class="stock-price-row">
+                <div class="stock-price" id="detail-price">₹2,450.50</div>
+                <div class="stock-change" id="detail-change">+1.45%</div>
+              </div>
+            </div>
+
+            <!-- Giant Score Card -->
+            <div class="score-badge-card" id="detail-score-card">
+              <div class="score-number-group">
+                <span class="score-label">Research Score</span>
+                <div>
+                  <span class="score-main-value" id="detail-score-num">84</span>
+                  <span class="score-max-denom">/100</span>
+                </div>
+              </div>
+              <div class="score-rating-group">
+                <span class="rating-badge" id="detail-rating-badge">Strong</span>
+                <span class="last-updated" id="detail-last-updated">Last updated 5 mins ago</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Partial Data Warning Banner -->
+          <div id="score-warning-note" style="display: none; align-items: center; gap: 10px; background: var(--warning-bg); border: 1px solid var(--warning-border); padding: 12px 20px; border-radius: 12px; margin-bottom: 32px; font-size: 13.5px; color: var(--text-primary); font-weight: 500;">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 18px; height: 18px; color: var(--warning); flex-shrink: 0;">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" />
+            </svg>
+            <span>Some metrics are unavailable, so the score is based only on available data.</span>
+          </div>
+
+          <!-- Grid: Why this score & Overall health -->
+          <div class="stock-grid-2col">
+            <!-- Why this score -->
+            <div class="why-score-card">
+              <h3 class="section-title-simple">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                </svg>
+                Why This Score?
+              </h3>
+              <ul class="why-score-list" id="detail-why-list">
+                <!-- Javascript populated -->
+              </ul>
+            </div>
+
+            <!-- Overall Health -->
+            <div class="health-card">
+              <h3 class="section-title-simple">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z" />
+                </svg>
+                Overall Health
+              </h3>
+              <div class="progress-group" id="detail-health-progress">
+                <!-- Javascript populated progress bars -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="metrics-section">
+            <div class="metrics-section-header">
+              <h3 class="section-title-simple">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />
+                </svg>
+                Key Metrics
+              </h3>
+            </div>
+            
+            <div class="metrics-grid" id="detail-metrics-grid">
+              <!-- Javascript populated cards with click triggers -->
+            </div>
+          </div>
+
+          <!-- Strengths & Weaknesses -->
+          <div class="procon-grid">
+            <!-- Strengths -->
+            <div class="procon-card strengths-card">
+              <h3 class="procon-title">
+                <span class="procon-icon">✓</span>
+                Strengths
+              </h3>
+              <ul class="procon-list" id="detail-strengths-list">
+                <!-- Javascript populated -->
+              </ul>
+            </div>
+
+            <!-- Weaknesses -->
+            <div class="procon-card weaknesses-card">
+              <h3 class="procon-title">
+                <span class="procon-icon">⚠</span>
+                Weaknesses
+              </h3>
+              <ul class="procon-list" id="detail-weaknesses-list">
+                <!-- Javascript populated -->
+              </ul>
+            </div>
+          </div>
+
+          <!-- About & Similar Stocks -->
+          <div class="about-similar-grid">
+            <div class="about-card">
+              <h3 class="section-title-simple">About the Company</h3>
+              <p class="about-text" id="detail-about-text">
+                <!-- Javascript populated -->
+              </p>
+            </div>
+
+            <div class="similar-card">
+              <h3 class="section-title-simple">Similar Stocks</h3>
+              <div class="similar-list" id="detail-similar-list">
+                <!-- Javascript populated -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Modal overlay for explanation side-drawer/popup -->
+    <div class="modal-overlay" id="metric-explanation-modal">
+      <div class="modal-content">
+        <button class="modal-close-btn" id="modal-close" aria-label="Close modal">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <h4 class="modal-title" id="modal-metric-name">P/E Ratio</h4>
+        <p class="modal-desc" id="modal-metric-desc">P/E Ratio shows how much investors are paying for every ₹1 of company earnings.</p>
+        <div id="modal-metric-formula-container" style="display: none;">
+          <div class="modal-formula-title">Formula</div>
+          <div class="modal-formula" id="modal-metric-formula">Market Price / Earnings Per Share (EPS)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p class="disclaimer">
+        This website provides stock research and educational information only. It does not provide investment advice or recommendations.
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

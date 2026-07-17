@@ -1,0 +1,3502 @@
+[
+  {
+    "name": "360 ONE WAM Ltd.",
+    "symbol": "360ONE",
+    "yahooSymbol": "360ONE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "3M India Ltd.",
+    "symbol": "3MINDIA",
+    "yahooSymbol": "3MINDIA.NS",
+    "sector": "Diversified",
+    "industry": "Diversified"
+  },
+  {
+    "name": "ABB India Ltd.",
+    "symbol": "ABB",
+    "yahooSymbol": "ABB.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "ACC Ltd.",
+    "symbol": "ACC",
+    "yahooSymbol": "ACC.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "ACME Solar Holdings Ltd.",
+    "symbol": "ACMESOLAR",
+    "yahooSymbol": "ACMESOLAR.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "AIA Engineering Ltd.",
+    "symbol": "AIAENG",
+    "yahooSymbol": "AIAENG.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "APL Apollo Tubes Ltd.",
+    "symbol": "APLAPOLLO",
+    "yahooSymbol": "APLAPOLLO.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "AU Small Finance Bank Ltd.",
+    "symbol": "AUBANK",
+    "yahooSymbol": "AUBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "AWL Agri Business Ltd.",
+    "symbol": "AWL",
+    "yahooSymbol": "AWL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Aadhar Housing Finance Ltd.",
+    "symbol": "AADHARHFC",
+    "yahooSymbol": "AADHARHFC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Aarti Industries Ltd.",
+    "symbol": "AARTIIND",
+    "yahooSymbol": "AARTIIND.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Aavas Financiers Ltd.",
+    "symbol": "AAVAS",
+    "yahooSymbol": "AAVAS.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Abbott India Ltd.",
+    "symbol": "ABBOTINDIA",
+    "yahooSymbol": "ABBOTINDIA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Action Construction Equipment Ltd.",
+    "symbol": "ACE",
+    "yahooSymbol": "ACE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Acutaas Chemicals Ltd.",
+    "symbol": "ACUTAAS",
+    "yahooSymbol": "ACUTAAS.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Adani Energy Solutions Ltd.",
+    "symbol": "ADANIENSOL",
+    "yahooSymbol": "ADANIENSOL.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Adani Enterprises Ltd.",
+    "symbol": "ADANIENT",
+    "yahooSymbol": "ADANIENT.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Adani Green Energy Ltd.",
+    "symbol": "ADANIGREEN",
+    "yahooSymbol": "ADANIGREEN.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Adani Ports and Special Economic Zone Ltd.",
+    "symbol": "ADANIPORTS",
+    "yahooSymbol": "ADANIPORTS.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Adani Power Ltd.",
+    "symbol": "ADANIPOWER",
+    "yahooSymbol": "ADANIPOWER.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Adani Total Gas Ltd.",
+    "symbol": "ATGL",
+    "yahooSymbol": "ATGL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Aditya Birla Capital Ltd.",
+    "symbol": "ABCAPITAL",
+    "yahooSymbol": "ABCAPITAL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Aditya Birla Fashion and Retail Ltd.",
+    "symbol": "ABFRL",
+    "yahooSymbol": "ABFRL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Aditya Birla Lifestyle Brands Ltd.",
+    "symbol": "ABLBL",
+    "yahooSymbol": "ABLBL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Aditya Birla Real Estate Ltd.",
+    "symbol": "ABREL",
+    "yahooSymbol": "ABREL.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Aditya Birla Sun Life AMC Ltd.",
+    "symbol": "ABSLAMC",
+    "yahooSymbol": "ABSLAMC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Aditya Infotech Ltd.",
+    "symbol": "CPPLUS",
+    "yahooSymbol": "CPPLUS.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Aegis Logistics Ltd.",
+    "symbol": "AEGISLOG",
+    "yahooSymbol": "AEGISLOG.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Aegis Vopak Terminals Ltd.",
+    "symbol": "AEGISVOPAK",
+    "yahooSymbol": "AEGISVOPAK.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Afcons Infrastructure Ltd.",
+    "symbol": "AFCONS",
+    "yahooSymbol": "AFCONS.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Affle 3i Ltd.",
+    "symbol": "AFFLE",
+    "yahooSymbol": "AFFLE.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Ajanta Pharmaceuticals Ltd.",
+    "symbol": "AJANTPHARM",
+    "yahooSymbol": "AJANTPHARM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Alkem Laboratories Ltd.",
+    "symbol": "ALKEM",
+    "yahooSymbol": "ALKEM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Allied Blenders and Distillers Ltd.",
+    "symbol": "ABDL",
+    "yahooSymbol": "ABDL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Amara Raja Energy & Mobility Ltd.",
+    "symbol": "ARE&M",
+    "yahooSymbol": "ARE&M.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Amber Enterprises India Ltd.",
+    "symbol": "AMBER",
+    "yahooSymbol": "AMBER.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Ambuja Cements Ltd.",
+    "symbol": "AMBUJACEM",
+    "yahooSymbol": "AMBUJACEM.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Anand Rathi Wealth Ltd.",
+    "symbol": "ANANDRATHI",
+    "yahooSymbol": "ANANDRATHI.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Anant Raj Ltd.",
+    "symbol": "ANANTRAJ",
+    "yahooSymbol": "ANANTRAJ.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Angel One Ltd.",
+    "symbol": "ANGELONE",
+    "yahooSymbol": "ANGELONE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Anthem Biosciences Ltd.",
+    "symbol": "ANTHEM",
+    "yahooSymbol": "ANTHEM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Anupam Rasayan India Ltd.",
+    "symbol": "ANURAS",
+    "yahooSymbol": "ANURAS.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Apar Industries Ltd.",
+    "symbol": "APARINDS",
+    "yahooSymbol": "APARINDS.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Apollo Hospitals Enterprise Ltd.",
+    "symbol": "APOLLOHOSP",
+    "yahooSymbol": "APOLLOHOSP.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Apollo Tyres Ltd.",
+    "symbol": "APOLLOTYRE",
+    "yahooSymbol": "APOLLOTYRE.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Aptus Value Housing Finance India Ltd.",
+    "symbol": "APTUS",
+    "yahooSymbol": "APTUS.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Asahi India Glass Ltd.",
+    "symbol": "ASAHIINDIA",
+    "yahooSymbol": "ASAHIINDIA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Ashok Leyland Ltd.",
+    "symbol": "ASHOKLEY",
+    "yahooSymbol": "ASHOKLEY.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Asian Paints Ltd.",
+    "symbol": "ASIANPAINT",
+    "yahooSymbol": "ASIANPAINT.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Aster DM Healthcare Ltd.",
+    "symbol": "ASTERDM",
+    "yahooSymbol": "ASTERDM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Astral Ltd.",
+    "symbol": "ASTRAL",
+    "yahooSymbol": "ASTRAL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Ather Energy Ltd.",
+    "symbol": "ATHERENERG",
+    "yahooSymbol": "ATHERENERG.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Atul Ltd.",
+    "symbol": "ATUL",
+    "yahooSymbol": "ATUL.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Aurobindo Pharma Ltd.",
+    "symbol": "AUROPHARMA",
+    "yahooSymbol": "AUROPHARMA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Authum Investment & Infrastructure Ltd.",
+    "symbol": "AIIL",
+    "yahooSymbol": "AIIL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Avenue Supermarts Ltd.",
+    "symbol": "DMART",
+    "yahooSymbol": "DMART.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Axis Bank Ltd.",
+    "symbol": "AXISBANK",
+    "yahooSymbol": "AXISBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "BEML Ltd.",
+    "symbol": "BEML",
+    "yahooSymbol": "BEML.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "BLS International Services Ltd.",
+    "symbol": "BLS",
+    "yahooSymbol": "BLS.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "BSE Ltd.",
+    "symbol": "BSE",
+    "yahooSymbol": "BSE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bajaj Auto Ltd.",
+    "symbol": "BAJAJ-AUTO",
+    "yahooSymbol": "BAJAJ-AUTO.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Bajaj Finance Ltd.",
+    "symbol": "BAJFINANCE",
+    "yahooSymbol": "BAJFINANCE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bajaj Finserv Ltd.",
+    "symbol": "BAJAJFINSV",
+    "yahooSymbol": "BAJAJFINSV.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bajaj Holdings & Investment Ltd.",
+    "symbol": "BAJAJHLDNG",
+    "yahooSymbol": "BAJAJHLDNG.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bajaj Housing Finance Ltd.",
+    "symbol": "BAJAJHFL",
+    "yahooSymbol": "BAJAJHFL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Balkrishna Industries Ltd.",
+    "symbol": "BALKRISIND",
+    "yahooSymbol": "BALKRISIND.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Balrampur Chini Mills Ltd.",
+    "symbol": "BALRAMCHIN",
+    "yahooSymbol": "BALRAMCHIN.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Bandhan Bank Ltd.",
+    "symbol": "BANDHANBNK",
+    "yahooSymbol": "BANDHANBNK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bank of Baroda",
+    "symbol": "BANKBARODA",
+    "yahooSymbol": "BANKBARODA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bank of India",
+    "symbol": "BANKINDIA",
+    "yahooSymbol": "BANKINDIA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "symbol": "MAHABANK",
+    "yahooSymbol": "MAHABANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Bata India Ltd.",
+    "symbol": "BATAINDIA",
+    "yahooSymbol": "BATAINDIA.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Bayer Cropscience Ltd.",
+    "symbol": "BAYERCROP",
+    "yahooSymbol": "BAYERCROP.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Belrise Industries Ltd.",
+    "symbol": "BELRISE",
+    "yahooSymbol": "BELRISE.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Berger Paints India Ltd.",
+    "symbol": "BERGEPAINT",
+    "yahooSymbol": "BERGEPAINT.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Bharat Dynamics Ltd.",
+    "symbol": "BDL",
+    "yahooSymbol": "BDL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Bharat Electronics Ltd.",
+    "symbol": "BEL",
+    "yahooSymbol": "BEL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Bharat Forge Ltd.",
+    "symbol": "BHARATFORG",
+    "yahooSymbol": "BHARATFORG.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Bharat Heavy Electricals Ltd.",
+    "symbol": "BHEL",
+    "yahooSymbol": "BHEL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Bharat Petroleum Corporation Ltd.",
+    "symbol": "BPCL",
+    "yahooSymbol": "BPCL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Bharti Airtel Ltd.",
+    "symbol": "BHARTIARTL",
+    "yahooSymbol": "BHARTIARTL.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Bharti Hexacom Ltd.",
+    "symbol": "BHARTIHEXA",
+    "yahooSymbol": "BHARTIHEXA.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Bikaji Foods International Ltd.",
+    "symbol": "BIKAJI",
+    "yahooSymbol": "BIKAJI.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Billionbrains Garage Ventures Ltd.",
+    "symbol": "GROWW",
+    "yahooSymbol": "GROWW.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Biocon Ltd.",
+    "symbol": "BIOCON",
+    "yahooSymbol": "BIOCON.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Birlasoft Ltd.",
+    "symbol": "BSOFT",
+    "yahooSymbol": "BSOFT.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Blue Dart Express Ltd.",
+    "symbol": "BLUEDART",
+    "yahooSymbol": "BLUEDART.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Blue Jet Healthcare Ltd.",
+    "symbol": "BLUEJET",
+    "yahooSymbol": "BLUEJET.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Blue Star Ltd.",
+    "symbol": "BLUESTARCO",
+    "yahooSymbol": "BLUESTARCO.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Bombay Burmah Trading Corporation Ltd.",
+    "symbol": "BBTC",
+    "yahooSymbol": "BBTC.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Bosch Ltd.",
+    "symbol": "BOSCHLTD",
+    "yahooSymbol": "BOSCHLTD.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Brainbees Solutions Ltd.",
+    "symbol": "FIRSTCRY",
+    "yahooSymbol": "FIRSTCRY.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Brigade Enterprises Ltd.",
+    "symbol": "BRIGADE",
+    "yahooSymbol": "BRIGADE.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Britannia Industries Ltd.",
+    "symbol": "BRITANNIA",
+    "yahooSymbol": "BRITANNIA.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "C.E. Info Systems Ltd.",
+    "symbol": "MAPMYINDIA",
+    "yahooSymbol": "MAPMYINDIA.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "CCL Products (I) Ltd.",
+    "symbol": "CCL",
+    "yahooSymbol": "CCL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "CESC Ltd.",
+    "symbol": "CESC",
+    "yahooSymbol": "CESC.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "CG Power and Industrial Solutions Ltd.",
+    "symbol": "CGPOWER",
+    "yahooSymbol": "CGPOWER.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "CIE Automotive India Ltd.",
+    "symbol": "CIEINDIA",
+    "yahooSymbol": "CIEINDIA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "CRISIL Ltd.",
+    "symbol": "CRISIL",
+    "yahooSymbol": "CRISIL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Can Fin Homes Ltd.",
+    "symbol": "CANFINHOME",
+    "yahooSymbol": "CANFINHOME.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Canara Bank",
+    "symbol": "CANBK",
+    "yahooSymbol": "CANBK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Canara HSBC Life Insurance Company Ltd.",
+    "symbol": "CANHLIFE",
+    "yahooSymbol": "CANHLIFE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Caplin Point Laboratories Ltd.",
+    "symbol": "CAPLIPOINT",
+    "yahooSymbol": "CAPLIPOINT.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Capri Global Capital Ltd.",
+    "symbol": "CGCL",
+    "yahooSymbol": "CGCL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Carborundum Universal Ltd.",
+    "symbol": "CARBORUNIV",
+    "yahooSymbol": "CARBORUNIV.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Cartrade Tech Ltd.",
+    "symbol": "CARTRADE",
+    "yahooSymbol": "CARTRADE.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Castrol India Ltd.",
+    "symbol": "CASTROLIND",
+    "yahooSymbol": "CASTROLIND.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Ceat Ltd.",
+    "symbol": "CEATLTD",
+    "yahooSymbol": "CEATLTD.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Cemindia Projects Ltd.",
+    "symbol": "CEMPRO",
+    "yahooSymbol": "CEMPRO.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Central Bank of India",
+    "symbol": "CENTRALBK",
+    "yahooSymbol": "CENTRALBK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Central Depository Services (India) Ltd.",
+    "symbol": "CDSL",
+    "yahooSymbol": "CDSL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Chalet Hotels Ltd.",
+    "symbol": "CHALET",
+    "yahooSymbol": "CHALET.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Chambal Fertilizers & Chemicals Ltd.",
+    "symbol": "CHAMBLFERT",
+    "yahooSymbol": "CHAMBLFERT.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Chennai Petroleum Corporation Ltd.",
+    "symbol": "CHENNPETRO",
+    "yahooSymbol": "CHENNPETRO.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Choice International Ltd.",
+    "symbol": "CHOICEIN",
+    "yahooSymbol": "CHOICEIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Cholamandalam Financial Holdings Ltd.",
+    "symbol": "CHOLAHLDNG",
+    "yahooSymbol": "CHOLAHLDNG.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Cholamandalam Investment and Finance Company Ltd.",
+    "symbol": "CHOLAFIN",
+    "yahooSymbol": "CHOLAFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Cipla Ltd.",
+    "symbol": "CIPLA",
+    "yahooSymbol": "CIPLA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "City Union Bank Ltd.",
+    "symbol": "CUB",
+    "yahooSymbol": "CUB.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Clean Science and Technology Ltd.",
+    "symbol": "CLEAN",
+    "yahooSymbol": "CLEAN.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Coal India Ltd.",
+    "symbol": "COALINDIA",
+    "yahooSymbol": "COALINDIA.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Cochin Shipyard Ltd.",
+    "symbol": "COCHINSHIP",
+    "yahooSymbol": "COCHINSHIP.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Coforge Ltd.",
+    "symbol": "COFORGE",
+    "yahooSymbol": "COFORGE.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Cohance Lifesciences Ltd.",
+    "symbol": "COHANCE",
+    "yahooSymbol": "COHANCE.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Colgate Palmolive (India) Ltd.",
+    "symbol": "COLPAL",
+    "yahooSymbol": "COLPAL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Computer Age Management Services Ltd.",
+    "symbol": "CAMS",
+    "yahooSymbol": "CAMS.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Concord Biotech Ltd.",
+    "symbol": "CONCORDBIO",
+    "yahooSymbol": "CONCORDBIO.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Container Corporation of India Ltd.",
+    "symbol": "CONCOR",
+    "yahooSymbol": "CONCOR.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Coromandel International Ltd.",
+    "symbol": "COROMANDEL",
+    "yahooSymbol": "COROMANDEL.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Craftsman Automation Ltd.",
+    "symbol": "CRAFTSMAN",
+    "yahooSymbol": "CRAFTSMAN.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "CreditAccess Grameen Ltd.",
+    "symbol": "CREDITACC",
+    "yahooSymbol": "CREDITACC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Crompton Greaves Consumer Electricals Ltd.",
+    "symbol": "CROMPTON",
+    "yahooSymbol": "CROMPTON.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Cummins India Ltd.",
+    "symbol": "CUMMINSIND",
+    "yahooSymbol": "CUMMINSIND.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Cyient Ltd.",
+    "symbol": "CYIENT",
+    "yahooSymbol": "CYIENT.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "DCM Shriram Ltd.",
+    "symbol": "DCMSHRIRAM",
+    "yahooSymbol": "DCMSHRIRAM.NS",
+    "sector": "Diversified",
+    "industry": "Diversified"
+  },
+  {
+    "name": "DLF Ltd.",
+    "symbol": "DLF",
+    "yahooSymbol": "DLF.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "DOMS Industries Ltd.",
+    "symbol": "DOMS",
+    "yahooSymbol": "DOMS.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Dabur India Ltd.",
+    "symbol": "DABUR",
+    "yahooSymbol": "DABUR.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Dalmia Bharat Ltd.",
+    "symbol": "DALBHARAT",
+    "yahooSymbol": "DALBHARAT.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Data Patterns (India) Ltd.",
+    "symbol": "DATAPATTNS",
+    "yahooSymbol": "DATAPATTNS.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+    "symbol": "DEEPAKFERT",
+    "yahooSymbol": "DEEPAKFERT.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Deepak Nitrite Ltd.",
+    "symbol": "DEEPAKNTR",
+    "yahooSymbol": "DEEPAKNTR.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Delhivery Ltd.",
+    "symbol": "DELHIVERY",
+    "yahooSymbol": "DELHIVERY.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Devyani International Ltd.",
+    "symbol": "DEVYANI",
+    "yahooSymbol": "DEVYANI.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Divi's Laboratories Ltd.",
+    "symbol": "DIVISLAB",
+    "yahooSymbol": "DIVISLAB.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Dixon Technologies (India) Ltd.",
+    "symbol": "DIXON",
+    "yahooSymbol": "DIXON.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Dr. Lal Path Labs Ltd.",
+    "symbol": "LALPATHLAB",
+    "yahooSymbol": "LALPATHLAB.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Dr. Reddy's Laboratories Ltd.",
+    "symbol": "DRREDDY",
+    "yahooSymbol": "DRREDDY.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "E.I.D. Parry (India) Ltd.",
+    "symbol": "EIDPARRY",
+    "yahooSymbol": "EIDPARRY.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "EIH Ltd.",
+    "symbol": "EIHOTEL",
+    "yahooSymbol": "EIHOTEL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Eicher Motors Ltd.",
+    "symbol": "EICHERMOT",
+    "yahooSymbol": "EICHERMOT.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Elecon Engineering Co. Ltd.",
+    "symbol": "ELECON",
+    "yahooSymbol": "ELECON.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Elgi Equipments Ltd.",
+    "symbol": "ELGIEQUIP",
+    "yahooSymbol": "ELGIEQUIP.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Emami Ltd.",
+    "symbol": "EMAMILTD",
+    "yahooSymbol": "EMAMILTD.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Emcure Pharmaceuticals Ltd.",
+    "symbol": "EMCURE",
+    "yahooSymbol": "EMCURE.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Emmvee Photovoltaic Power Ltd.",
+    "symbol": "EMMVEE",
+    "yahooSymbol": "EMMVEE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Endurance Technologies Ltd.",
+    "symbol": "ENDURANCE",
+    "yahooSymbol": "ENDURANCE.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Engineers India Ltd.",
+    "symbol": "ENGINERSIN",
+    "yahooSymbol": "ENGINERSIN.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Eris Lifesciences Ltd.",
+    "symbol": "ERIS",
+    "yahooSymbol": "ERIS.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Escorts Kubota Ltd.",
+    "symbol": "ESCORTS",
+    "yahooSymbol": "ESCORTS.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Eternal Ltd.",
+    "symbol": "ETERNAL",
+    "yahooSymbol": "ETERNAL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Exide Industries Ltd.",
+    "symbol": "EXIDEIND",
+    "yahooSymbol": "EXIDEIND.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "FSN E-Commerce Ventures Ltd.",
+    "symbol": "NYKAA",
+    "yahooSymbol": "NYKAA.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Federal Bank Ltd.",
+    "symbol": "FEDERALBNK",
+    "yahooSymbol": "FEDERALBNK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Fertilisers and Chemicals Travancore Ltd.",
+    "symbol": "FACT",
+    "yahooSymbol": "FACT.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Finolex Cables Ltd.",
+    "symbol": "FINCABLES",
+    "yahooSymbol": "FINCABLES.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Firstsource Solutions Ltd.",
+    "symbol": "FSL",
+    "yahooSymbol": "FSL.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Five-Star Business Finance Ltd.",
+    "symbol": "FIVESTAR",
+    "yahooSymbol": "FIVESTAR.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Force Motors Ltd.",
+    "symbol": "FORCEMOT",
+    "yahooSymbol": "FORCEMOT.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Fortis Healthcare Ltd.",
+    "symbol": "FORTIS",
+    "yahooSymbol": "FORTIS.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "GAIL (India) Ltd.",
+    "symbol": "GAIL",
+    "yahooSymbol": "GAIL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "GE Vernova T&D India Ltd.",
+    "symbol": "GVT&D",
+    "yahooSymbol": "GVT&D.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "GMR Airports Ltd.",
+    "symbol": "GMRAIRPORT",
+    "yahooSymbol": "GMRAIRPORT.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Gabriel India Ltd.",
+    "symbol": "GABRIEL",
+    "yahooSymbol": "GABRIEL.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Gallantt Ispat Ltd.",
+    "symbol": "GALLANTT",
+    "yahooSymbol": "GALLANTT.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Garden Reach Shipbuilders & Engineers Ltd.",
+    "symbol": "GRSE",
+    "yahooSymbol": "GRSE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "General Insurance Corporation of India",
+    "symbol": "GICRE",
+    "yahooSymbol": "GICRE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Gillette India Ltd.",
+    "symbol": "GILLETTE",
+    "yahooSymbol": "GILLETTE.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Gland Pharma Ltd.",
+    "symbol": "GLAND",
+    "yahooSymbol": "GLAND.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Glaxosmithkline Pharmaceuticals Ltd.",
+    "symbol": "GLAXO",
+    "yahooSymbol": "GLAXO.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Glenmark Pharmaceuticals Ltd.",
+    "symbol": "GLENMARK",
+    "yahooSymbol": "GLENMARK.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Global Health Ltd.",
+    "symbol": "MEDANTA",
+    "yahooSymbol": "MEDANTA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Go Digit General Insurance Ltd.",
+    "symbol": "GODIGIT",
+    "yahooSymbol": "GODIGIT.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Godawari Power & Ispat Ltd.",
+    "symbol": "GPIL",
+    "yahooSymbol": "GPIL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Godfrey Phillips India Ltd.",
+    "symbol": "GODFRYPHLP",
+    "yahooSymbol": "GODFRYPHLP.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Godrej Consumer Products Ltd.",
+    "symbol": "GODREJCP",
+    "yahooSymbol": "GODREJCP.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Godrej Industries Ltd.",
+    "symbol": "GODREJIND",
+    "yahooSymbol": "GODREJIND.NS",
+    "sector": "Diversified",
+    "industry": "Diversified"
+  },
+  {
+    "name": "Godrej Properties Ltd.",
+    "symbol": "GODREJPROP",
+    "yahooSymbol": "GODREJPROP.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Granules India Ltd.",
+    "symbol": "GRANULES",
+    "yahooSymbol": "GRANULES.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Graphite India Ltd.",
+    "symbol": "GRAPHITE",
+    "yahooSymbol": "GRAPHITE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Grasim Industries Ltd.",
+    "symbol": "GRASIM",
+    "yahooSymbol": "GRASIM.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Gravita India Ltd.",
+    "symbol": "GRAVITA",
+    "yahooSymbol": "GRAVITA.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Great Eastern Shipping Co. Ltd.",
+    "symbol": "GESHIP",
+    "yahooSymbol": "GESHIP.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Gujarat Fluorochemicals Ltd.",
+    "symbol": "FLUOROCHEM",
+    "yahooSymbol": "FLUOROCHEM.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Gujarat Mineral Development Corporation Ltd.",
+    "symbol": "GMDCLTD",
+    "yahooSymbol": "GMDCLTD.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "H.E.G. Ltd.",
+    "symbol": "HEG",
+    "yahooSymbol": "HEG.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "HBL Engineering Ltd.",
+    "symbol": "HBLENGINE",
+    "yahooSymbol": "HBLENGINE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "HCL Technologies Ltd.",
+    "symbol": "HCLTECH",
+    "yahooSymbol": "HCLTECH.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "HDB Financial Services Ltd.",
+    "symbol": "HDBFS",
+    "yahooSymbol": "HDBFS.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "HDFC Asset Management Company Ltd.",
+    "symbol": "HDFCAMC",
+    "yahooSymbol": "HDFCAMC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "HDFC Bank Ltd.",
+    "symbol": "HDFCBANK",
+    "yahooSymbol": "HDFCBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "HDFC Life Insurance Company Ltd.",
+    "symbol": "HDFCLIFE",
+    "yahooSymbol": "HDFCLIFE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "HFCL Ltd.",
+    "symbol": "HFCL",
+    "yahooSymbol": "HFCL.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Havells India Ltd.",
+    "symbol": "HAVELLS",
+    "yahooSymbol": "HAVELLS.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Hero MotoCorp Ltd.",
+    "symbol": "HEROMOTOCO",
+    "yahooSymbol": "HEROMOTOCO.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Hexaware Technologies Ltd.",
+    "symbol": "HEXT",
+    "yahooSymbol": "HEXT.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Himadri Speciality Chemical Ltd.",
+    "symbol": "HSCL",
+    "yahooSymbol": "HSCL.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Hindalco Industries Ltd.",
+    "symbol": "HINDALCO",
+    "yahooSymbol": "HINDALCO.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Hindustan Aeronautics Ltd.",
+    "symbol": "HAL",
+    "yahooSymbol": "HAL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Hindustan Copper Ltd.",
+    "symbol": "HINDCOPPER",
+    "yahooSymbol": "HINDCOPPER.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Hindustan Petroleum Corporation Ltd.",
+    "symbol": "HINDPETRO",
+    "yahooSymbol": "HINDPETRO.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Hindustan Unilever Ltd.",
+    "symbol": "HINDUNILVR",
+    "yahooSymbol": "HINDUNILVR.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Hindustan Zinc Ltd.",
+    "symbol": "HINDZINC",
+    "yahooSymbol": "HINDZINC.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Hitachi Energy India Ltd.",
+    "symbol": "POWERINDIA",
+    "yahooSymbol": "POWERINDIA.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Home First Finance Company India Ltd.",
+    "symbol": "HOMEFIRST",
+    "yahooSymbol": "HOMEFIRST.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Honasa Consumer Ltd.",
+    "symbol": "HONASA",
+    "yahooSymbol": "HONASA.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Honeywell Automation India Ltd.",
+    "symbol": "HONAUT",
+    "yahooSymbol": "HONAUT.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Housing & Urban Development Corporation Ltd.",
+    "symbol": "HUDCO",
+    "yahooSymbol": "HUDCO.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Hyundai Motor India Ltd.",
+    "symbol": "HYUNDAI",
+    "yahooSymbol": "HYUNDAI.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "ICICI Bank Ltd.",
+    "symbol": "ICICIBANK",
+    "yahooSymbol": "ICICIBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "ICICI Lombard General Insurance Company Ltd.",
+    "symbol": "ICICIGI",
+    "yahooSymbol": "ICICIGI.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "ICICI Prudential Asset Management Company Ltd.",
+    "symbol": "ICICIAMC",
+    "yahooSymbol": "ICICIAMC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "ICICI Prudential Life Insurance Company Ltd.",
+    "symbol": "ICICIPRULI",
+    "yahooSymbol": "ICICIPRULI.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "IDBI Bank Ltd.",
+    "symbol": "IDBI",
+    "yahooSymbol": "IDBI.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "IDFC First Bank Ltd.",
+    "symbol": "IDFCFIRSTB",
+    "yahooSymbol": "IDFCFIRSTB.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "IFCI Ltd.",
+    "symbol": "IFCI",
+    "yahooSymbol": "IFCI.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "IIFL Finance Ltd.",
+    "symbol": "IIFL",
+    "yahooSymbol": "IIFL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "IRB Infrastructure Developers Ltd.",
+    "symbol": "IRB",
+    "yahooSymbol": "IRB.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "IRCON International Ltd.",
+    "symbol": "IRCON",
+    "yahooSymbol": "IRCON.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "ITC Hotels Ltd.",
+    "symbol": "ITCHOTELS",
+    "yahooSymbol": "ITCHOTELS.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "ITC Ltd.",
+    "symbol": "ITC",
+    "yahooSymbol": "ITC.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "ITI Ltd.",
+    "symbol": "ITI",
+    "yahooSymbol": "ITI.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Indegene Ltd.",
+    "symbol": "INDGN",
+    "yahooSymbol": "INDGN.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "India Cements Ltd.",
+    "symbol": "INDIACEM",
+    "yahooSymbol": "INDIACEM.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Indiamart Intermesh Ltd.",
+    "symbol": "INDIAMART",
+    "yahooSymbol": "INDIAMART.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Indian Bank",
+    "symbol": "INDIANB",
+    "yahooSymbol": "INDIANB.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Indian Energy Exchange Ltd.",
+    "symbol": "IEX",
+    "yahooSymbol": "IEX.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Indian Hotels Co. Ltd.",
+    "symbol": "INDHOTEL",
+    "yahooSymbol": "INDHOTEL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Indian Oil Corporation Ltd.",
+    "symbol": "IOC",
+    "yahooSymbol": "IOC.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "symbol": "IOB",
+    "yahooSymbol": "IOB.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Indian Railway Catering And Tourism Corporation Ltd.",
+    "symbol": "IRCTC",
+    "yahooSymbol": "IRCTC.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Indian Railway Finance Corporation Ltd.",
+    "symbol": "IRFC",
+    "yahooSymbol": "IRFC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Indian Renewable Energy Development Agency Ltd.",
+    "symbol": "IREDA",
+    "yahooSymbol": "IREDA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Indraprastha Gas Ltd.",
+    "symbol": "IGL",
+    "yahooSymbol": "IGL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Indus Towers Ltd.",
+    "symbol": "INDUSTOWER",
+    "yahooSymbol": "INDUSTOWER.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "IndusInd Bank Ltd.",
+    "symbol": "INDUSINDBK",
+    "yahooSymbol": "INDUSINDBK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Info Edge (India) Ltd.",
+    "symbol": "NAUKRI",
+    "yahooSymbol": "NAUKRI.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Infosys Ltd.",
+    "symbol": "INFY",
+    "yahooSymbol": "INFY.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Inox Wind Ltd.",
+    "symbol": "INOXWIND",
+    "yahooSymbol": "INOXWIND.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Intellect Design Arena Ltd.",
+    "symbol": "INTELLECT",
+    "yahooSymbol": "INTELLECT.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "InterGlobe Aviation Ltd.",
+    "symbol": "INDIGO",
+    "yahooSymbol": "INDIGO.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "International Gemological Institute Ltd.",
+    "symbol": "IGIL",
+    "yahooSymbol": "IGIL.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Inventurus Knowledge Solutions Ltd.",
+    "symbol": "IKS",
+    "yahooSymbol": "IKS.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Ipca Laboratories Ltd.",
+    "symbol": "IPCALAB",
+    "yahooSymbol": "IPCALAB.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "J.B. Chemicals & Pharmaceuticals Ltd.",
+    "symbol": "JBCHEPHARM",
+    "yahooSymbol": "JBCHEPHARM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "J.K. Cement Ltd.",
+    "symbol": "JKCEMENT",
+    "yahooSymbol": "JKCEMENT.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "JBM Auto Ltd.",
+    "symbol": "JBMA",
+    "yahooSymbol": "JBMA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "JK Tyre & Industries Ltd.",
+    "symbol": "JKTYRE",
+    "yahooSymbol": "JKTYRE.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "JM Financial Ltd.",
+    "symbol": "JMFINANCIL",
+    "yahooSymbol": "JMFINANCIL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "JSW Cement Ltd.",
+    "symbol": "JSWCEMENT",
+    "yahooSymbol": "JSWCEMENT.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "JSW Dulux Ltd.",
+    "symbol": "JSWDULUX",
+    "yahooSymbol": "JSWDULUX.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "JSW Energy Ltd.",
+    "symbol": "JSWENERGY",
+    "yahooSymbol": "JSWENERGY.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "JSW Infrastructure Ltd.",
+    "symbol": "JSWINFRA",
+    "yahooSymbol": "JSWINFRA.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "JSW Steel Ltd.",
+    "symbol": "JSWSTEEL",
+    "yahooSymbol": "JSWSTEEL.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Jain Resource Recycling Ltd.",
+    "symbol": "JAINREC",
+    "yahooSymbol": "JAINREC.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Jaiprakash Power Ventures Ltd.",
+    "symbol": "JPPOWER",
+    "yahooSymbol": "JPPOWER.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Jammu & Kashmir Bank Ltd.",
+    "symbol": "J&KBANK",
+    "yahooSymbol": "J&KBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Jindal Saw Ltd.",
+    "symbol": "JINDALSAW",
+    "yahooSymbol": "JINDALSAW.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Jindal Stainless Ltd.",
+    "symbol": "JSL",
+    "yahooSymbol": "JSL.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Jindal Steel Ltd.",
+    "symbol": "JINDALSTEL",
+    "yahooSymbol": "JINDALSTEL.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Jio Financial Services Ltd.",
+    "symbol": "JIOFIN",
+    "yahooSymbol": "JIOFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Jubilant Foodworks Ltd.",
+    "symbol": "JUBLFOOD",
+    "yahooSymbol": "JUBLFOOD.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Jubilant Ingrevia Ltd.",
+    "symbol": "JUBLINGREA",
+    "yahooSymbol": "JUBLINGREA.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Jubilant Pharmova Ltd.",
+    "symbol": "JUBLPHARMA",
+    "yahooSymbol": "JUBLPHARMA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Jupiter Wagons Ltd.",
+    "symbol": "JWL",
+    "yahooSymbol": "JWL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Jyoti CNC Automation Ltd.",
+    "symbol": "JYOTICNC",
+    "yahooSymbol": "JYOTICNC.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "K.P.R. Mill Ltd.",
+    "symbol": "KPRMILL",
+    "yahooSymbol": "KPRMILL.NS",
+    "sector": "Diversified",
+    "industry": "Textiles"
+  },
+  {
+    "name": "KEI Industries Ltd.",
+    "symbol": "KEI",
+    "yahooSymbol": "KEI.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "KPIT Technologies Ltd.",
+    "symbol": "KPITTECH",
+    "yahooSymbol": "KPITTECH.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Kajaria Ceramics Ltd.",
+    "symbol": "KAJARIACER",
+    "yahooSymbol": "KAJARIACER.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Kalpataru Projects International Ltd.",
+    "symbol": "KPIL",
+    "yahooSymbol": "KPIL.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Kalyan Jewellers India Ltd.",
+    "symbol": "KALYANKJIL",
+    "yahooSymbol": "KALYANKJIL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Karur Vysya Bank Ltd.",
+    "symbol": "KARURVYSYA",
+    "yahooSymbol": "KARURVYSYA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Kaynes Technology India Ltd.",
+    "symbol": "KAYNES",
+    "yahooSymbol": "KAYNES.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Kec International Ltd.",
+    "symbol": "KEC",
+    "yahooSymbol": "KEC.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Kfin Technologies Ltd.",
+    "symbol": "KFINTECH",
+    "yahooSymbol": "KFINTECH.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Kirloskar Oil Eng Ltd.",
+    "symbol": "KIRLOSENG",
+    "yahooSymbol": "KIRLOSENG.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Kotak Mahindra Bank Ltd.",
+    "symbol": "KOTAKBANK",
+    "yahooSymbol": "KOTAKBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Krishna Institute of Medical Sciences Ltd.",
+    "symbol": "KIMS",
+    "yahooSymbol": "KIMS.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "L&T Finance Ltd.",
+    "symbol": "LTF",
+    "yahooSymbol": "LTF.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "L&T Technology Services Ltd.",
+    "symbol": "LTTS",
+    "yahooSymbol": "LTTS.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "LG Electronics India Ltd.",
+    "symbol": "LGEINDIA",
+    "yahooSymbol": "LGEINDIA.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "LIC Housing Finance Ltd.",
+    "symbol": "LICHSGFIN",
+    "yahooSymbol": "LICHSGFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "LT Foods Ltd.",
+    "symbol": "LTFOODS",
+    "yahooSymbol": "LTFOODS.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "LTM Ltd.",
+    "symbol": "LTM",
+    "yahooSymbol": "LTM.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Larsen & Toubro Ltd.",
+    "symbol": "LT",
+    "yahooSymbol": "LT.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Latent View Analytics Ltd.",
+    "symbol": "LATENTVIEW",
+    "yahooSymbol": "LATENTVIEW.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Laurus Labs Ltd.",
+    "symbol": "LAURUSLABS",
+    "yahooSymbol": "LAURUSLABS.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Leela Palaces Hotels & Resorts Ltd.",
+    "symbol": "THELEELA",
+    "yahooSymbol": "THELEELA.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Lemon Tree Hotels Ltd.",
+    "symbol": "LEMONTREE",
+    "yahooSymbol": "LEMONTREE.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Lenskart Solutions Ltd.",
+    "symbol": "LENSKART",
+    "yahooSymbol": "LENSKART.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Life Insurance Corporation of India",
+    "symbol": "LICI",
+    "yahooSymbol": "LICI.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Linde India Ltd.",
+    "symbol": "LINDEINDIA",
+    "yahooSymbol": "LINDEINDIA.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Lloyds Metals And Energy Ltd.",
+    "symbol": "LLOYDSME",
+    "yahooSymbol": "LLOYDSME.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Lodha Developers Ltd.",
+    "symbol": "LODHA",
+    "yahooSymbol": "LODHA.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Lupin Ltd.",
+    "symbol": "LUPIN",
+    "yahooSymbol": "LUPIN.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "MMTC Ltd.",
+    "symbol": "MMTC",
+    "yahooSymbol": "MMTC.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "MRF Ltd.",
+    "symbol": "MRF",
+    "yahooSymbol": "MRF.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Mahanagar Gas Ltd.",
+    "symbol": "MGL",
+    "yahooSymbol": "MGL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Mahindra & Mahindra Financial Services Ltd.",
+    "symbol": "M&MFIN",
+    "yahooSymbol": "M&MFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Mahindra & Mahindra Ltd.",
+    "symbol": "M&M",
+    "yahooSymbol": "M&M.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Manappuram Finance Ltd.",
+    "symbol": "MANAPPURAM",
+    "yahooSymbol": "MANAPPURAM.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Mangalore Refinery & Petrochemicals Ltd.",
+    "symbol": "MRPL",
+    "yahooSymbol": "MRPL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Mankind Pharma Ltd.",
+    "symbol": "MANKIND",
+    "yahooSymbol": "MANKIND.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Marico Ltd.",
+    "symbol": "MARICO",
+    "yahooSymbol": "MARICO.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Maruti Suzuki India Ltd.",
+    "symbol": "MARUTI",
+    "yahooSymbol": "MARUTI.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Max Financial Services Ltd.",
+    "symbol": "MFSL",
+    "yahooSymbol": "MFSL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Max Healthcare Institute Ltd.",
+    "symbol": "MAXHEALTH",
+    "yahooSymbol": "MAXHEALTH.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Mazagoan Dock Shipbuilders Ltd.",
+    "symbol": "MAZDOCK",
+    "yahooSymbol": "MAZDOCK.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Meesho Ltd.",
+    "symbol": "MEESHO",
+    "yahooSymbol": "MEESHO.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Minda Corporation Ltd.",
+    "symbol": "MINDACORP",
+    "yahooSymbol": "MINDACORP.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Motherson Sumi Wiring India Ltd.",
+    "symbol": "MSUMI",
+    "yahooSymbol": "MSUMI.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Motilal Oswal Financial Services Ltd.",
+    "symbol": "MOTILALOFS",
+    "yahooSymbol": "MOTILALOFS.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "MphasiS Ltd.",
+    "symbol": "MPHASIS",
+    "yahooSymbol": "MPHASIS.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Multi Commodity Exchange of India Ltd.",
+    "symbol": "MCX",
+    "yahooSymbol": "MCX.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Muthoot Finance Ltd.",
+    "symbol": "MUTHOOTFIN",
+    "yahooSymbol": "MUTHOOTFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "NATCO Pharma Ltd.",
+    "symbol": "NATCOPHARM",
+    "yahooSymbol": "NATCOPHARM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "NBCC (India) Ltd.",
+    "symbol": "NBCC",
+    "yahooSymbol": "NBCC.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "NCC Ltd.",
+    "symbol": "NCC",
+    "yahooSymbol": "NCC.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "NHPC Ltd.",
+    "symbol": "NHPC",
+    "yahooSymbol": "NHPC.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "NLC India Ltd.",
+    "symbol": "NLCINDIA",
+    "yahooSymbol": "NLCINDIA.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "NMDC Ltd.",
+    "symbol": "NMDC",
+    "yahooSymbol": "NMDC.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "NMDC Steel Ltd.",
+    "symbol": "NSLNISP",
+    "yahooSymbol": "NSLNISP.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "NTPC Green Energy Ltd.",
+    "symbol": "NTPCGREEN",
+    "yahooSymbol": "NTPCGREEN.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "NTPC Ltd.",
+    "symbol": "NTPC",
+    "yahooSymbol": "NTPC.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Narayana Hrudayalaya Ltd.",
+    "symbol": "NH",
+    "yahooSymbol": "NH.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "National Aluminium Co. Ltd.",
+    "symbol": "NATIONALUM",
+    "yahooSymbol": "NATIONALUM.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Nava Ltd.",
+    "symbol": "NAVA",
+    "yahooSymbol": "NAVA.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Navin Fluorine International Ltd.",
+    "symbol": "NAVINFLUOR",
+    "yahooSymbol": "NAVINFLUOR.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Nestle India Ltd.",
+    "symbol": "NESTLEIND",
+    "yahooSymbol": "NESTLEIND.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Netweb Technologies India Ltd.",
+    "symbol": "NETWEB",
+    "yahooSymbol": "NETWEB.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Neuland Laboratories Ltd.",
+    "symbol": "NEULANDLAB",
+    "yahooSymbol": "NEULANDLAB.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Newgen Software Technologies Ltd.",
+    "symbol": "NEWGEN",
+    "yahooSymbol": "NEWGEN.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Nippon Life India Asset Management Ltd.",
+    "symbol": "NAM-INDIA",
+    "yahooSymbol": "NAM-INDIA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Niva Bupa Health Insurance Company Ltd.",
+    "symbol": "NIVABUPA",
+    "yahooSymbol": "NIVABUPA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Nuvama Wealth Management Ltd.",
+    "symbol": "NUVAMA",
+    "yahooSymbol": "NUVAMA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Nuvoco Vistas Corporation Ltd.",
+    "symbol": "NUVOCO",
+    "yahooSymbol": "NUVOCO.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Oberoi Realty Ltd.",
+    "symbol": "OBEROIRLTY",
+    "yahooSymbol": "OBEROIRLTY.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Oil & Natural Gas Corporation Ltd.",
+    "symbol": "ONGC",
+    "yahooSymbol": "ONGC.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Oil India Ltd.",
+    "symbol": "OIL",
+    "yahooSymbol": "OIL.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Ola Electric Mobility Ltd.",
+    "symbol": "OLAELEC",
+    "yahooSymbol": "OLAELEC.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Olectra Greentech Ltd.",
+    "symbol": "OLECTRA",
+    "yahooSymbol": "OLECTRA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "One 97 Communications Ltd.",
+    "symbol": "PAYTM",
+    "yahooSymbol": "PAYTM.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Onesource Specialty Pharma Ltd.",
+    "symbol": "ONESOURCE",
+    "yahooSymbol": "ONESOURCE.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Oracle Financial Services Software Ltd.",
+    "symbol": "OFSS",
+    "yahooSymbol": "OFSS.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "PB Fintech Ltd.",
+    "symbol": "POLICYBZR",
+    "yahooSymbol": "POLICYBZR.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "PCBL Chemical Ltd.",
+    "symbol": "PCBL",
+    "yahooSymbol": "PCBL.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "PG Electroplast Ltd.",
+    "symbol": "PGEL",
+    "yahooSymbol": "PGEL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "PI Industries Ltd.",
+    "symbol": "PIIND",
+    "yahooSymbol": "PIIND.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "PNB Housing Finance Ltd.",
+    "symbol": "PNBHOUSING",
+    "yahooSymbol": "PNBHOUSING.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "PTC Industries Ltd.",
+    "symbol": "PTCIL",
+    "yahooSymbol": "PTCIL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "PVR INOX Ltd.",
+    "symbol": "PVRINOX",
+    "yahooSymbol": "PVRINOX.NS",
+    "sector": "Diversified",
+    "industry": "Media Entertainment & Publication"
+  },
+  {
+    "name": "Page Industries Ltd.",
+    "symbol": "PAGEIND",
+    "yahooSymbol": "PAGEIND.NS",
+    "sector": "Diversified",
+    "industry": "Textiles"
+  },
+  {
+    "name": "Paradeep Phosphates Ltd.",
+    "symbol": "PARADEEP",
+    "yahooSymbol": "PARADEEP.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Patanjali Foods Ltd.",
+    "symbol": "PATANJALI",
+    "yahooSymbol": "PATANJALI.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Persistent Systems Ltd.",
+    "symbol": "PERSISTENT",
+    "yahooSymbol": "PERSISTENT.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Petronet LNG Ltd.",
+    "symbol": "PETRONET",
+    "yahooSymbol": "PETRONET.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Pfizer Ltd.",
+    "symbol": "PFIZER",
+    "yahooSymbol": "PFIZER.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Phoenix Mills Ltd.",
+    "symbol": "PHOENIXLTD",
+    "yahooSymbol": "PHOENIXLTD.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Physicswallah Ltd.",
+    "symbol": "PWL",
+    "yahooSymbol": "PWL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Pidilite Industries Ltd.",
+    "symbol": "PIDILITIND",
+    "yahooSymbol": "PIDILITIND.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Pine Labs Ltd.",
+    "symbol": "PINELABS",
+    "yahooSymbol": "PINELABS.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Piramal Finance Ltd.",
+    "symbol": "PIRAMALFIN",
+    "yahooSymbol": "PIRAMALFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Piramal Pharma Ltd.",
+    "symbol": "PPLPHARMA",
+    "yahooSymbol": "PPLPHARMA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Poly Medicure Ltd.",
+    "symbol": "POLYMED",
+    "yahooSymbol": "POLYMED.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Polycab India Ltd.",
+    "symbol": "POLYCAB",
+    "yahooSymbol": "POLYCAB.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Poonawalla Fincorp Ltd.",
+    "symbol": "POONAWALLA",
+    "yahooSymbol": "POONAWALLA.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Power Finance Corporation Ltd.",
+    "symbol": "PFC",
+    "yahooSymbol": "PFC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Power Grid Corporation of India Ltd.",
+    "symbol": "POWERGRID",
+    "yahooSymbol": "POWERGRID.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Premier Energies Ltd.",
+    "symbol": "PREMIERENE",
+    "yahooSymbol": "PREMIERENE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Prestige Estates Projects Ltd.",
+    "symbol": "PRESTIGE",
+    "yahooSymbol": "PRESTIGE.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Punjab National Bank",
+    "symbol": "PNB",
+    "yahooSymbol": "PNB.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "R R Kabel Ltd.",
+    "symbol": "RRKABEL",
+    "yahooSymbol": "RRKABEL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "RBL Bank Ltd.",
+    "symbol": "RBLBANK",
+    "yahooSymbol": "RBLBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "REC Ltd.",
+    "symbol": "RECLTD",
+    "yahooSymbol": "RECLTD.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "RHI MAGNESITA INDIA LTD.",
+    "symbol": "RHIM",
+    "yahooSymbol": "RHIM.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "RITES Ltd.",
+    "symbol": "RITES",
+    "yahooSymbol": "RITES.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Radico Khaitan Ltd",
+    "symbol": "RADICO",
+    "yahooSymbol": "RADICO.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Rail Vikas Nigam Ltd.",
+    "symbol": "RVNL",
+    "yahooSymbol": "RVNL.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Railtel Corporation Of India Ltd.",
+    "symbol": "RAILTEL",
+    "yahooSymbol": "RAILTEL.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Rainbow Childrens Medicare Ltd.",
+    "symbol": "RAINBOW",
+    "yahooSymbol": "RAINBOW.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Ramkrishna Forgings Ltd.",
+    "symbol": "RKFORGE",
+    "yahooSymbol": "RKFORGE.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Redington Ltd.",
+    "symbol": "REDINGTON",
+    "yahooSymbol": "REDINGTON.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Reliance Industries Ltd.",
+    "symbol": "RELIANCE",
+    "yahooSymbol": "RELIANCE.NS",
+    "sector": "Energy & Power",
+    "industry": "Oil Gas & Consumable Fuels"
+  },
+  {
+    "name": "Reliance Power Ltd.",
+    "symbol": "RPOWER",
+    "yahooSymbol": "RPOWER.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "SBFC Finance Ltd.",
+    "symbol": "SBFC",
+    "yahooSymbol": "SBFC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "SBI Cards and Payment Services Ltd.",
+    "symbol": "SBICARD",
+    "yahooSymbol": "SBICARD.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "SBI Life Insurance Company Ltd.",
+    "symbol": "SBILIFE",
+    "yahooSymbol": "SBILIFE.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "SJVN Ltd.",
+    "symbol": "SJVN",
+    "yahooSymbol": "SJVN.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "SRF Ltd.",
+    "symbol": "SRF",
+    "yahooSymbol": "SRF.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Sagility Ltd.",
+    "symbol": "SAGILITY",
+    "yahooSymbol": "SAGILITY.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Sai Life Sciences Ltd.",
+    "symbol": "SAILIFE",
+    "yahooSymbol": "SAILIFE.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Sammaan Capital Ltd.",
+    "symbol": "SAMMAANCAP",
+    "yahooSymbol": "SAMMAANCAP.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Samvardhana Motherson International Ltd.",
+    "symbol": "MOTHERSON",
+    "yahooSymbol": "MOTHERSON.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Sapphire Foods India Ltd.",
+    "symbol": "SAPPHIRE",
+    "yahooSymbol": "SAPPHIRE.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Sarda Energy and Minerals Ltd.",
+    "symbol": "SARDAEN",
+    "yahooSymbol": "SARDAEN.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Saregama India Ltd",
+    "symbol": "SAREGAMA",
+    "yahooSymbol": "SAREGAMA.NS",
+    "sector": "Diversified",
+    "industry": "Media Entertainment & Publication"
+  },
+  {
+    "name": "Schaeffler India Ltd.",
+    "symbol": "SCHAEFFLER",
+    "yahooSymbol": "SCHAEFFLER.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Schneider Electric Infrastructure Ltd.",
+    "symbol": "SCHNEIDER",
+    "yahooSymbol": "SCHNEIDER.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Shipping Corporation of India Ltd.",
+    "symbol": "SCI",
+    "yahooSymbol": "SCI.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  },
+  {
+    "name": "Shree Cement Ltd.",
+    "symbol": "SHREECEM",
+    "yahooSymbol": "SHREECEM.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Shriram Finance Ltd.",
+    "symbol": "SHRIRAMFIN",
+    "yahooSymbol": "SHRIRAMFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Shyam Metalics and Energy Ltd.",
+    "symbol": "SHYAMMETL",
+    "yahooSymbol": "SHYAMMETL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Siemens Energy India Ltd.",
+    "symbol": "ENRIN",
+    "yahooSymbol": "ENRIN.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Siemens Ltd.",
+    "symbol": "SIEMENS",
+    "yahooSymbol": "SIEMENS.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Signatureglobal (India) Ltd.",
+    "symbol": "SIGNATURE",
+    "yahooSymbol": "SIGNATURE.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Sobha Ltd.",
+    "symbol": "SOBHA",
+    "yahooSymbol": "SOBHA.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Realty"
+  },
+  {
+    "name": "Solar Industries India Ltd.",
+    "symbol": "SOLARINDS",
+    "yahooSymbol": "SOLARINDS.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Sona BLW Precision Forgings Ltd.",
+    "symbol": "SONACOMS",
+    "yahooSymbol": "SONACOMS.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Sonata Software Ltd.",
+    "symbol": "SONATSOFTW",
+    "yahooSymbol": "SONATSOFTW.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Star Health and Allied Insurance Company Ltd.",
+    "symbol": "STARHEALTH",
+    "yahooSymbol": "STARHEALTH.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "State Bank of India",
+    "symbol": "SBIN",
+    "yahooSymbol": "SBIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Steel Authority of India Ltd.",
+    "symbol": "SAIL",
+    "yahooSymbol": "SAIL.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Sumitomo Chemical India Ltd.",
+    "symbol": "SUMICHEM",
+    "yahooSymbol": "SUMICHEM.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Sun Pharmaceutical Industries Ltd.",
+    "symbol": "SUNPHARMA",
+    "yahooSymbol": "SUNPHARMA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Sun TV Network Ltd.",
+    "symbol": "SUNTV",
+    "yahooSymbol": "SUNTV.NS",
+    "sector": "Diversified",
+    "industry": "Media Entertainment & Publication"
+  },
+  {
+    "name": "Sundaram Finance Ltd.",
+    "symbol": "SUNDARMFIN",
+    "yahooSymbol": "SUNDARMFIN.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Supreme Industries Ltd.",
+    "symbol": "SUPREMEIND",
+    "yahooSymbol": "SUPREMEIND.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Supreme Petrochem Ltd.",
+    "symbol": "SPLPETRO",
+    "yahooSymbol": "SPLPETRO.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Suzlon Energy Ltd.",
+    "symbol": "SUZLON",
+    "yahooSymbol": "SUZLON.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Swan Corp Ltd.",
+    "symbol": "SWANCORP",
+    "yahooSymbol": "SWANCORP.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Swiggy Ltd.",
+    "symbol": "SWIGGY",
+    "yahooSymbol": "SWIGGY.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Syngene International Ltd.",
+    "symbol": "SYNGENE",
+    "yahooSymbol": "SYNGENE.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Syrma SGS Technology Ltd.",
+    "symbol": "SYRMA",
+    "yahooSymbol": "SYRMA.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "TBO Tek Ltd.",
+    "symbol": "TBOTEK",
+    "yahooSymbol": "TBOTEK.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "TVS Motor Company Ltd.",
+    "symbol": "TVSMOTOR",
+    "yahooSymbol": "TVSMOTOR.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Tata Capital Ltd.",
+    "symbol": "TATACAP",
+    "yahooSymbol": "TATACAP.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Tata Chemicals Ltd.",
+    "symbol": "TATACHEM",
+    "yahooSymbol": "TATACHEM.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "Tata Communications Ltd.",
+    "symbol": "TATACOMM",
+    "yahooSymbol": "TATACOMM.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Tata Consultancy Services Ltd.",
+    "symbol": "TCS",
+    "yahooSymbol": "TCS.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Tata Consumer Products Ltd.",
+    "symbol": "TATACONSUM",
+    "yahooSymbol": "TATACONSUM.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Tata Elxsi Ltd.",
+    "symbol": "TATAELXSI",
+    "yahooSymbol": "TATAELXSI.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Tata Investment Corporation Ltd.",
+    "symbol": "TATAINVEST",
+    "yahooSymbol": "TATAINVEST.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "Tata Motors Ltd.",
+    "symbol": "TMCV",
+    "yahooSymbol": "TMCV.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Tata Motors Passenger Vehicles Ltd.",
+    "symbol": "TMPV",
+    "yahooSymbol": "TMPV.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Tata Power Co. Ltd.",
+    "symbol": "TATAPOWER",
+    "yahooSymbol": "TATAPOWER.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Tata Steel Ltd.",
+    "symbol": "TATASTEEL",
+    "yahooSymbol": "TATASTEEL.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Tata Technologies Ltd.",
+    "symbol": "TATATECH",
+    "yahooSymbol": "TATATECH.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Tata Teleservices (Maharashtra) Ltd.",
+    "symbol": "TTML",
+    "yahooSymbol": "TTML.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Tech Mahindra Ltd.",
+    "symbol": "TECHM",
+    "yahooSymbol": "TECHM.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Techno Electric & Engineering Company Ltd.",
+    "symbol": "TECHNOE",
+    "yahooSymbol": "TECHNOE.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction"
+  },
+  {
+    "name": "Tega Industries Ltd.",
+    "symbol": "TEGA",
+    "yahooSymbol": "TEGA.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Tejas Networks Ltd.",
+    "symbol": "TEJASNET",
+    "yahooSymbol": "TEJASNET.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Tenneco Clean Air India Ltd.",
+    "symbol": "TENNIND",
+    "yahooSymbol": "TENNIND.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "The New India Assurance Company Ltd.",
+    "symbol": "NIACL",
+    "yahooSymbol": "NIACL.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "The Ramco Cements Ltd.",
+    "symbol": "RAMCOCEM",
+    "yahooSymbol": "RAMCOCEM.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Thermax Ltd.",
+    "symbol": "THERMAX",
+    "yahooSymbol": "THERMAX.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Timken India Ltd.",
+    "symbol": "TIMKEN",
+    "yahooSymbol": "TIMKEN.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Titagarh Rail Systems Ltd.",
+    "symbol": "TITAGARH",
+    "yahooSymbol": "TITAGARH.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Titan Company Ltd.",
+    "symbol": "TITAN",
+    "yahooSymbol": "TITAN.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Torrent Pharmaceuticals Ltd.",
+    "symbol": "TORNTPHARM",
+    "yahooSymbol": "TORNTPHARM.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Torrent Power Ltd.",
+    "symbol": "TORNTPOWER",
+    "yahooSymbol": "TORNTPOWER.NS",
+    "sector": "Energy & Power",
+    "industry": "Power"
+  },
+  {
+    "name": "Transformers And Rectifiers (India) Ltd.",
+    "symbol": "TARIL",
+    "yahooSymbol": "TARIL.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Travel Food Services Ltd.",
+    "symbol": "TRAVELFOOD",
+    "yahooSymbol": "TRAVELFOOD.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Trent Ltd.",
+    "symbol": "TRENT",
+    "yahooSymbol": "TRENT.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Trident Ltd.",
+    "symbol": "TRIDENT",
+    "yahooSymbol": "TRIDENT.NS",
+    "sector": "Diversified",
+    "industry": "Textiles"
+  },
+  {
+    "name": "Triveni Turbine Ltd.",
+    "symbol": "TRITURBINE",
+    "yahooSymbol": "TRITURBINE.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Tube Investments of India Ltd.",
+    "symbol": "TIINDIA",
+    "yahooSymbol": "TIINDIA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "UCO Bank",
+    "symbol": "UCOBANK",
+    "yahooSymbol": "UCOBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "UNO Minda Ltd.",
+    "symbol": "UNOMINDA",
+    "yahooSymbol": "UNOMINDA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "UPL Ltd.",
+    "symbol": "UPL",
+    "yahooSymbol": "UPL.NS",
+    "sector": "Diversified",
+    "industry": "Chemicals"
+  },
+  {
+    "name": "UTI Asset Management Company Ltd.",
+    "symbol": "UTIAMC",
+    "yahooSymbol": "UTIAMC.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "UltraTech Cement Ltd.",
+    "symbol": "ULTRACEMCO",
+    "yahooSymbol": "ULTRACEMCO.NS",
+    "sector": "Industrial & Construction",
+    "industry": "Construction Materials"
+  },
+  {
+    "name": "Union Bank of India",
+    "symbol": "UNIONBANK",
+    "yahooSymbol": "UNIONBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "United Breweries Ltd.",
+    "symbol": "UBL",
+    "yahooSymbol": "UBL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "United Spirits Ltd.",
+    "symbol": "UNITDSPR",
+    "yahooSymbol": "UNITDSPR.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Urban Company Ltd.",
+    "symbol": "URBANCO",
+    "yahooSymbol": "URBANCO.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Usha Martin Ltd.",
+    "symbol": "USHAMART",
+    "yahooSymbol": "USHAMART.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Vardhman Textiles Ltd.",
+    "symbol": "VTL",
+    "yahooSymbol": "VTL.NS",
+    "sector": "Diversified",
+    "industry": "Textiles"
+  },
+  {
+    "name": "Varun Beverages Ltd.",
+    "symbol": "VBL",
+    "yahooSymbol": "VBL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "Vedanta Ltd.",
+    "symbol": "VEDL",
+    "yahooSymbol": "VEDL.NS",
+    "sector": "Metals & Mining",
+    "industry": "Metals & Mining"
+  },
+  {
+    "name": "Vijaya Diagnostic Centre Ltd.",
+    "symbol": "VIJAYA",
+    "yahooSymbol": "VIJAYA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Vishal Mega Mart Ltd.",
+    "symbol": "VMM",
+    "yahooSymbol": "VMM.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Services"
+  },
+  {
+    "name": "Vodafone Idea Ltd.",
+    "symbol": "IDEA",
+    "yahooSymbol": "IDEA.NS",
+    "sector": "Technology",
+    "industry": "Telecommunication"
+  },
+  {
+    "name": "Voltas Ltd.",
+    "symbol": "VOLTAS",
+    "yahooSymbol": "VOLTAS.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Waaree Energies Ltd.",
+    "symbol": "WAAREEENER",
+    "yahooSymbol": "WAAREEENER.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Welspun Corp Ltd.",
+    "symbol": "WELCORP",
+    "yahooSymbol": "WELCORP.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Welspun Living Ltd.",
+    "symbol": "WELSPUNLIV",
+    "yahooSymbol": "WELSPUNLIV.NS",
+    "sector": "Diversified",
+    "industry": "Textiles"
+  },
+  {
+    "name": "Whirlpool of India Ltd.",
+    "symbol": "WHIRLPOOL",
+    "yahooSymbol": "WHIRLPOOL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Consumer Durables"
+  },
+  {
+    "name": "Wipro Ltd.",
+    "symbol": "WIPRO",
+    "yahooSymbol": "WIPRO.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Wockhardt Ltd.",
+    "symbol": "WOCKPHARMA",
+    "yahooSymbol": "WOCKPHARMA.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Yes Bank Ltd.",
+    "symbol": "YESBANK",
+    "yahooSymbol": "YESBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Financial Services"
+  },
+  {
+    "name": "ZF Commercial Vehicle Control Systems India Ltd.",
+    "symbol": "ZFCVINDIA",
+    "yahooSymbol": "ZFCVINDIA.NS",
+    "sector": "Automotive",
+    "industry": "Automobile and Auto Components"
+  },
+  {
+    "name": "Zee Entertainment Enterprises Ltd.",
+    "symbol": "ZEEL",
+    "yahooSymbol": "ZEEL.NS",
+    "sector": "Diversified",
+    "industry": "Media Entertainment & Publication"
+  },
+  {
+    "name": "Zen Technologies Ltd.",
+    "symbol": "ZENTEC",
+    "yahooSymbol": "ZENTEC.NS",
+    "sector": "Diversified",
+    "industry": "Capital Goods"
+  },
+  {
+    "name": "Zensar Technolgies Ltd.",
+    "symbol": "ZENSARTECH",
+    "yahooSymbol": "ZENSARTECH.NS",
+    "sector": "Technology",
+    "industry": "Information Technology"
+  },
+  {
+    "name": "Zydus Lifesciences Ltd.",
+    "symbol": "ZYDUSLIFE",
+    "yahooSymbol": "ZYDUSLIFE.NS",
+    "sector": "Healthcare",
+    "industry": "Healthcare"
+  },
+  {
+    "name": "Zydus Wellness Ltd.",
+    "symbol": "ZYDUSWELL",
+    "yahooSymbol": "ZYDUSWELL.NS",
+    "sector": "Consumer Goods",
+    "industry": "Fast Moving Consumer Goods"
+  },
+  {
+    "name": "eClerx Services Ltd.",
+    "symbol": "ECLERX",
+    "yahooSymbol": "ECLERX.NS",
+    "sector": "Diversified",
+    "industry": "Services"
+  }
+]
